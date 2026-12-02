@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "name": "sandbox_01",
+  "note": "M2 战斗沙盒：4 张场上的卡 + 2 张手牌，验证触发、技力、强化普攻、状态与盟约。",
+  "battle": 1,
+  "baseHp": 10,
+  "seed": 20261125,
+  "statScale": 4.0,
+  "pacts": {
+    "A01": 0,
+    "A03": 0,
+    "A05": 0,
+    "A06": 0,
+    "A07": 0,
+    "A08": 0
+  },
+  "hand": ["B18", "B29"],
+  "deck": ["B24", "B25", "B26"],
+  "allies": [
+    {"cardId": "B30", "cell": [6, 7]},
+    {"cardId": "B19", "cell": [5, 8]},
+    {"cardId": "B32", "cell": [6, 9]},
+    {"cardId": "B17", "cell": [5, 7]}
+  ],
+  "enemyOverrides": {
+    "WARRIOR": {"hp": 600},
+    "ARCHER": {"hp": 500},
+    "TANK": {"hp": 1200}
+  },
+  "spawns": [
+    {"battle": 1, "time": 0.0,  "enemyId": "WARRIOR", "count": 2, "routeId": "R4", "interval": 1.5},
+    {"battle": 1, "time": 6.0,  "enemyId": "ARCHER",  "count": 2, "routeId": "R5", "interval": 1.0},
+    {"battle": 1, "time": 14.0, "enemyId": "TANK",    "count": 1, "routeId": "R4", "interval": 0.0}
+  ]
+}

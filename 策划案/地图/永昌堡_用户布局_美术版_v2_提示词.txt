@@ -1,0 +1,19 @@
+生成方式：内置 image_gen。实际地形与路线以用户布局参考和后续Excel为准，美术图片不作为精确寻路数据。
+Use case: sketch-to-render. Generate a revised high-quality top-down 2D Chinese fortress game map illustration. Reference 1 is the NEW AUTHORITATIVE terrain blueprint (only its LEFT rectangular map is rendered). Reference 2 is the previous art version and supplies STYLE, materials, lighting and architectural character. Update terrain to reference 1; do NOT preserve obsolete bottom layout from reference 2.
+No diagram, UI, lettering, route text, coordinate labels, grid overlay, watermark, characters. Render only the beautiful playable environment. Near-orthographic overhead view with shallow visible masonry sides, full rectangular fort, aspect ratio approximately 13:11. Warm ochre stone, grey Chinese roof tiles, restrained traditional buildings and gardens in nonplayable areas, stone-paved walkable spaces, empty flat elevated stone deployment platforms with low parapets. Ground stays spacious and uncluttered.
+Reference 1 color interpretation: peach=walkable stone ground, green=EMPTY raised flat deployment terrace (not trees, not green paint, not pitched roof), white=nonplayable building/garden infill. Red=enemy entry arch with red banners, blue=headquarters with blue banners. Six enemy entrance cells (two north, four east). BLUE HEADQUARTERS NOW OCCUPIES TWO VERTICALLY ADJOINING CELLS near the lower edge left of center; depict a connected two-cell blue-bannered headquarters zone with clearly readable access from ground to its right at BOTH cells, not only an exterior southern gate. Keep walkable access to both headquarters cells open.
+Changes especially at bottom: left crooked high platform extends DOWN by one cell; green one-cell platform immediately LEFT of upper blue base cell; bottom central high platform is now ONLY TWO CELLS WIDE, ONE CELL HIGH, with broad ground below and to its right. REMOVE the previous extra stacked central platforms. Exact reference1 silhouette overrides previous art.
+For absolute placement use this 13-column 11-row matrix, top to bottom; X architectural infill, D ground, G raised terrace, R red gate, B blue headquarters:
+RXXXXRXXXXXXX
+DGXXDDXXXXXXX
+DGXXDGXXDDDDR
+DGGGDGXXDXXXX
+DDDDDGXXDGXXX
+GGGDDGXXDGXXX
+XXGDDGXXDGXXX
+XXGDDDGGDGGGX
+XXGDDDDDDDDDR
+XXXGBDGGDDDDR
+XXXXBDDDDDDDR
+Rows and columns are equal-size game cells. Preserve all connected platform shapes and ground widths. Do not add extra terraces or close roads with roofs/walls. Preserve six red gate locations precisely. Green platforms have usable flat tops, architecture and foliage strictly inside white infill. Red entries at far-right bottom three adjacent cells may be three arches of same gate complex. Render natural stone materials instead of schematic colors.
+The route list on the right of reference 1 is metadata only: DO NOT draw it, do not change composition to include it. Polished hand-painted strategy-game environment, comparable detail and warm even daylight to reference 2, clear silhouette and navigable surfaces.

@@ -1,0 +1,31 @@
+# Godot
+yongchang-killer/.godot/
+
+# 本地调参覆盖，不入库
+yongchang-killer/content/tuning/override.json
+
+# Python
+tools/__pycache__/
+**/__pycache__/
+*.pyc
+
+# 本机构建缓存和临时探查文件
+/build/
+/yongchang-killer/tmp/
+/tmp_items_probe.py
+/tmp_items_report.txt
+~$*.xlsx
+
+# 仅保留当前工程，不上传历史版本、发布包和生成过程产物
+/dist/
+/art_archive/
+/outputs/
+/yongchang-killer/output/
+/策划案/历史版本/
+# 游戏使用 ui/art/preparation_speed_lines.ogv；4K原始备选视频仅保留本机
+/yongchang-killer/Cailiao/UI/游戏内/速度线/*.mp4
+
+# 系统 / 工具杂项
+_acl_recovery/
+Thumbs.db
+.DS_Store

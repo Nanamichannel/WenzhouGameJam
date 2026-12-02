@@ -1,0 +1,216 @@
+{
+  "B01": {
+    "name": "杜槐",
+    "pacts": [
+      "A01"
+    ],
+    "texture": "res://Cailiao/UI/卡牌/独立卡面/B01.png"
+  },
+  "B02": {
+    "name": "王德",
+    "pacts": [
+      "A02"
+    ],
+    "texture": "res://Cailiao/UI/卡牌/独立卡面/B02.png"
+  },
+  "B03": {
+    "name": "史际",
+    "pacts": [
+      "A03"
+    ],
+    "texture": "res://Cailiao/UI/卡牌/独立卡面/B03.png"
+  },
+  "B04": {
+    "name": "汤和",
+    "pacts": [
+      "A04"
+    ],
+    "texture": "res://Cailiao/UI/卡牌/独立卡面/B04.png"
+  },
+  "B05": {
+    "name": "王沛",
+    "pacts": [
+      "A06",
+      "A05"
+    ],
+    "texture": "res://Cailiao/UI/卡牌/独立卡面/B05.png"
+  },
+  "B06": {
+    "name": "王名世",
+    "pacts": [
+      "A08",
+      "A07"
+    ],
+    "texture": "res://Cailiao/UI/卡牌/独立卡面/B06.png"
+  },
+  "B07": {
+    "name": "王诤",
+    "pacts": [
+      "A03"
+    ],
+    "texture": "res://Cailiao/UI/卡牌/独立卡面/B07.png"
+  },
+  "B08": {
+    "name": "王叔臬",
+    "pacts": [
+      "A04"
+    ],
+    "texture": "res://Cailiao/UI/卡牌/独立卡面/B08.png"
+  },
+  "B09": {
+    "name": "祭契·杜槐",
+    "pacts": [
+      "A01"
+    ],
+    "texture": "res://Cailiao/UI/卡牌/独立卡面/B09.png"
+  },
+  "B10": {
+    "name": "血刃·杜槐",
+    "pacts": [
+      "A01",
+      "A07"
+    ],
+    "texture": "res://Cailiao/UI/卡牌/独立卡面/B10.png"
+  },
+  "B11": {
+    "name": "燎原·王德",
+    "pacts": [
+      "A02"
+    ],
+    "texture": "res://Cailiao/UI/卡牌/独立卡面/B11.png"
+  },
+  "B12": {
+    "name": "摄魂·王德",
+    "pacts": [
+      "A02",
+      "A08"
+    ],
+    "texture": "res://Cailiao/UI/卡牌/独立卡面/B12.png"
+  },
+  "B13": {
+    "name": "守誓·史际",
+    "pacts": [
+      "A03"
+    ],
+    "texture": "res://Cailiao/UI/卡牌/独立卡面/B13.png"
+  },
+  "B14": {
+    "name": "疾锋·王诤",
+    "pacts": [
+      "A03"
+    ],
+    "texture": "res://Cailiao/UI/卡牌/独立卡面/B14.png"
+  },
+  "B15": {
+    "name": "游商·汤和",
+    "pacts": [
+      "A04"
+    ],
+    "texture": "res://Cailiao/UI/卡牌/独立卡面/B15.png"
+  },
+  "B16": {
+    "name": "坚垒·王叔臬",
+    "pacts": [
+      "A04"
+    ],
+    "texture": "res://Cailiao/UI/卡牌/独立卡面/B16.png"
+  },
+  "B17": {
+    "name": "续命·王名世",
+    "pacts": [
+      "A08"
+    ],
+    "texture": "res://Cailiao/UI/卡牌/独立卡面/B17.png"
+  },
+  "B18": {
+    "name": "奋武·王沛",
+    "pacts": [
+      "A05"
+    ],
+    "texture": "res://Cailiao/UI/卡牌/独立卡面/B18.png"
+  },
+  "B19": {
+    "name": "催律·王名世",
+    "pacts": [
+      "A07"
+    ],
+    "texture": "res://Cailiao/UI/卡牌/独立卡面/B19.png"
+  },
+  "B20": {
+    "name": "讯箭·王沛",
+    "pacts": [
+      "A06"
+    ],
+    "texture": "res://Cailiao/UI/卡牌/独立卡面/B20.png"
+  },
+  "B21": {
+    "name": "借势·汤和",
+    "pacts": [],
+    "texture": "res://Cailiao/UI/卡牌/独立卡面/B21.png"
+  },
+  "B22": {
+    "name": "追时·史际",
+    "pacts": [],
+    "texture": "res://Cailiao/UI/卡牌/独立卡面/B22.png"
+  },
+  "B23": {
+    "name": "搏命·王名世",
+    "pacts": [],
+    "texture": "res://Cailiao/UI/卡牌/独立卡面/B23.png"
+  },
+  "B24": {
+    "name": "并锋·王德",
+    "pacts": [],
+    "texture": "res://Cailiao/UI/卡牌/独立卡面/B24.png"
+  },
+  "B25": {
+    "name": "固守·史际",
+    "pacts": [],
+    "texture": "res://Cailiao/UI/卡牌/独立卡面/B25.png"
+  },
+  "B26": {
+    "name": "破阵·王诤",
+    "pacts": [],
+    "texture": "res://Cailiao/UI/卡牌/独立卡面/B26.png"
+  },
+  "B27": {
+    "name": "鸣钟·王名世",
+    "pacts": [
+      "A07"
+    ],
+    "texture": "res://Cailiao/UI/卡牌/独立卡面/B27.png"
+  },
+  "B28": {
+    "name": "振军·王沛",
+    "pacts": [
+      "A06"
+    ],
+    "texture": "res://Cailiao/UI/卡牌/独立卡面/B28.png"
+  },
+  "B29": {
+    "name": "照影·杜槐",
+    "pacts": [],
+    "texture": "res://Cailiao/UI/卡牌/独立卡面/B29.png"
+  },
+  "B30": {
+    "name": "殉契·杜槐",
+    "pacts": [
+      "A01"
+    ],
+    "texture": "res://Cailiao/UI/卡牌/独立卡面/B30.png"
+  },
+  "B31": {
+    "name": "养生·王名世",
+    "pacts": [
+      "A08"
+    ],
+    "texture": "res://Cailiao/UI/卡牌/独立卡面/B31.png"
+  },
+  "B32": {
+    "name": "励锋·王沛",
+    "pacts": [
+      "A05"
+    ],
+    "texture": "res://Cailiao/UI/卡牌/独立卡面/B32.png"
+  }
+}

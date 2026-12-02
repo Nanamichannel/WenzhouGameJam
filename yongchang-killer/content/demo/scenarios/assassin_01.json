@@ -1,0 +1,16 @@
+{
+  "battle": 1,
+  "baseHp": 10,
+  "seed": 981,
+  "statScale": 1.0,
+  "allyDefs": {
+    "DUMMY": {"name": "训练盾兵", "hp": 1000, "atk": 0, "interval": 2, "block": 2, "kind": "melee"}
+  },
+  "allies": [
+    {"defId": "DUMMY", "cell": [9, 8]},
+    {"defId": "DUMMY", "cell": [7, 8]}
+  ],
+  "spawns": [
+    {"battle": 1, "time": 0, "enemyId": "ASSASSIN", "count": 1, "routeId": "R4", "interval": 0, "mutationSlots": [0]}
+  ]
+}

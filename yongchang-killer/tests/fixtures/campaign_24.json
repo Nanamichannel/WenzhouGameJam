@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "title": "24 节点扩展测试",
+  "events": {"count": 4, "afterBattles": [1, 4, 6, 9, 11, 14, 16, 19], "pool": ["EV_A", "EV_C", "EV_D", "EV_H"]},
+  "battles": [
+    {
+      "drawTarget": 4, "actionPoints": 8, "deploySlots": 5, "shop": false, "postBattlePicks": 1,
+      "waves": [{"time": 0, "enemyId": "WARRIOR", "count": 1, "routeId": "R4", "interval": 0}]
+    },
+    {
+      "drawTarget": 4, "actionPoints": 8, "deploySlots": 5, "shop": false, "postBattlePicks": 1,
+      "waves": [{"time": 0, "enemyId": "ARCHER", "count": 1, "routeId": "R5", "interval": 0}]
+    },
+    {
+      "drawTarget": 4, "actionPoints": 8, "deploySlots": 5, "shop": false, "postBattlePicks": 1,
+      "waves": [{"time": 0, "enemyId": "TANK", "count": 1, "routeId": "R4", "interval": 0}]
+    },
+    {
+      "drawTarget": 4, "actionPoints": 8, "deploySlots": 5, "shop": true, "postBattlePicks": 1,
+      "waves": [{"time": 0, "enemyId": "ASSASSIN", "count": 1, "routeId": "R5", "interval": 0}]
+    },
+    {
+      "drawTarget": 4, "actionPoints": 8, "deploySlots": 5, "shop": false, "postBattlePicks": 1,
+      "waves": [{"time": 0, "enemyId": "WARRIOR", "count": 1, "routeId": "R4", "interval": 0}]
+    },
+    {
+      "drawTarget": 4, "actionPoints": 8, "deploySlots": 5, "shop": false, "postBattlePicks": 1,
+      "waves": [{"time": 0, "enemyId": "ARCHER", "count": 1, "routeId": "R5", "interval": 0}]
+    },
+    {
+      "drawTarget": 4, "actionPoints": 8, "deploySlots": 5, "shop": false, "postBattlePicks": 1,
+      "waves": [{"time": 0, "enemyId": "TANK", "count": 1, "routeId": "R4", "interval": 0}]
+    },
+    {
+      "drawTarget": 4, "actionPoints": 8, "deploySlots": 5, "shop": true, "postBattlePicks": 1,
+      "waves": [{"time": 0, "enemyId": "ASSASSIN", "count": 1, "routeId": "R5", "interval": 0}]
+    },
+    {
+      "drawTarget": 4, "actionPoints": 8, "deploySlots": 5, "shop": false, "postBattlePicks": 1,
+      "waves": [{"time": 0, "enemyId": "WARRIOR", "count": 1, "routeId": "R4", "interval": 0}]
+    },
+    {
+      "drawTarget": 4, "actionPoints": 8, "deploySlots": 5, "shop": false, "postBattlePicks": 1, "boss": true,
+      "waves": [{"time": 0, "enemyId": "BOSS_A", "count": 1, "routeId": "R3", "interval": 0}]
+    },
+    {
+      "drawTarget": 6, "actionPoints": 10, "deploySlots": 6, "shop": false, "postBattlePicks": 1,
+      "waves": [{"time": 0, "enemyId": "TANK", "count": 1, "routeId": "R4", "interval": 0}]
+    },
+    {
+      "drawTarget": 6, "actionPoints": 10, "deploySlots": 6, "shop": true, "postBattlePicks": 2,
+      "waves": [{"time": 0, "enemyId": "ASSASSIN", "count": 1, "routeId": "R5", "interval": 0}]
+    },
+    {
+      "drawTarget": 6, "actionPoints": 10, "deploySlots": 6, "shop": false, "postBattlePicks": 1,
+      "waves": [{"time": 0, "enemyId": "WARRIOR", "count": 1, "routeId": "R4", "interval": 0}]
+    },
+    {
+      "drawTarget": 6, "actionPoints": 10, "deploySlots": 6, "shop": false, "postBattlePicks": 1,
+      "waves": [{"time": 0, "enemyId": "ARCHER", "count": 1, "routeId": "R5", "interval": 0}]
+    },
+    {
+      "drawTarget": 6, "actionPoints": 10, "deploySlots": 6, "shop": false, "postBattlePicks": 1,
+      "waves": [{"time": 0, "enemyId": "TANK", "count": 1, "routeId": "R4", "interval": 0}]
+    },
+    {
+      "drawTarget": 6, "actionPoints": 10, "deploySlots": 6, "shop": true, "postBattlePicks": 1,
+      "waves": [{"time": 0, "enemyId": "ASSASSIN", "count": 1, "routeId": "R5", "interval": 0}]
+    },
+    {
+      "drawTarget": 6, "actionPoints": 10, "deploySlots": 6, "shop": false, "postBattlePicks": 1,
+      "waves": [{"time": 0, "enemyId": "WARRIOR", "count": 1, "routeId": "R4", "interval": 0}]
+    },
+    {
+      "drawTarget": 6, "actionPoints": 10, "deploySlots": 6, "shop": false, "postBattlePicks": 1,
+      "waves": [{"time": 0, "enemyId": "ARCHER", "count": 1, "routeId": "R5", "interval": 0}]
+    },
+    {
+      "drawTarget": 6, "actionPoints": 10, "deploySlots": 6, "shop": true, "postBattlePicks": 1,
+      "waves": [{"time": 3, "enemyId": "TANK", "count": 4, "routeId": "R4", "interval": 2}]
+    },
+    {
+      "drawTarget": 6, "actionPoints": 10, "deploySlots": 6, "shop": false, "postBattlePicks": 0, "boss": true,
+      "waves": [{"time": 0, "enemyId": "BOSS_A", "count": 1, "routeId": "R3", "interval": 0}]
+    }
+  ]
+}

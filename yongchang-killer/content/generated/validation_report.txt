@@ -1,0 +1,20 @@
+source: 策划案\关卡设计_工作版.xlsx
+generated: 2026-11-24T22:50:55+08:00
+schemaVersion: 2
+
+ERRORS: 0
+
+WARNINGS: 9
+[WARN] 关卡 2: 还没有出怪数据
+[WARN] 关卡 3: 还没有出怪数据
+[WARN] 关卡 4: 还没有出怪数据
+[WARN] 关卡 5: 还没有出怪数据
+[WARN] 关卡 6: 还没有出怪数据
+[WARN] 关卡 7: 还没有出怪数据
+[WARN] 关卡 8: 还没有出怪数据
+[WARN] 关卡 9: 还没有出怪数据
+[WARN] 第 9 场: 还没有 BOSS 出怪行
+
+map: 6 routes, 6 red doors
+spawns: 15 events, 21 enemies
+enemies: 8, bosses: 3, cards: 32

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "note": "下列技能只供同职业精英使用。",
+  "enemies": {
+    "WARRIOR": {
+      "attack": "melee",
+      "attackHealOnDamage": 10.0,
+      "abilities": [],
+      "note": "普攻造成正伤害后恢复自身生命"
+    },
+    "ARCHER": {
+      "attack": "ranged",
+      "attackSplashDamage": 10.0,
+      "attackDamageOverTime": {"damage": 5.0, "duration": 5.0},
+      "abilities": [],
+      "note": "围绕主目标溅射相邻八格，主目标受到有效普攻伤害后每秒承受箭伤"
+    },
+    "TANK": {
+      "attack": "melee",
+      "blockerStunCooldown": 15.0,
+      "blockerStunDuration": 5.0,
+      "targetPriority": 1,
+      "abilities": [],
+      "note": "入场后开始计时，技能就绪时眩晕当前阻挡者"
+    },
+    "SUPPORT": {
+      "attack": "ranged",
+      "supportSkills": {
+        "pulse": {"initialDelay": 10.0, "cooldown": 10.0, "duration": 5.0, "attack": 5.0, "moveSpeed": 0.2, "radius": 2.5},
+        "summon": {"initialDelay": 15.0, "cooldown": 15.0, "count": 3, "hp": 10.0}
+      },
+      "abilities": [],
+      "note": "对吟游范围内的其他敌人鼓舞、对我方削弱，沿自身路线召唤嘲讽诱饵。"
+    },
+    "ASSASSIN": {
+      "blinkCooldown": 10.0,
+      "blinkDistance": 1.0,
+      "targetPriority": -1,
+      "note": "闪现越过阻挡者。无阻挡目标时保留已就绪的闪现。"
+    }
+  }
+}

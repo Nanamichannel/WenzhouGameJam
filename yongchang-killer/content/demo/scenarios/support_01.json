@@ -1,0 +1,17 @@
+{
+  "battle": 1,
+  "baseHp": 10,
+  "seed": 984,
+  "allyDefs": {
+    "NEAR": {"name": "邻格测试靶", "hp": 1000, "atk": 10, "interval": 100, "range": 3, "block": 0, "kind": "ranged"},
+    "FAR": {"name": "外围对照靶", "hp": 1000, "atk": 10, "interval": 100, "range": 0, "block": 0, "kind": "melee"}
+  },
+  "allies": [
+    {"defId": "NEAR", "cell": [10, 7]},
+    {"defId": "FAR", "cell": [7, 7]}
+  ],
+  "spawns": [
+    {"battle": 1, "time": 0, "enemyId": "SUPPORT", "count": 1, "routeId": "R4", "interval": 0, "mutationSlots": [0]},
+    {"battle": 1, "time": 0, "enemyId": "WARRIOR", "count": 1, "routeId": "R4", "interval": 0}
+  ]
+}

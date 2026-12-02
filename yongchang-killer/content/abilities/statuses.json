@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "statuses": {
+    "slow": {
+      "name": "减速",
+      "stack": "refresh",
+      "note": "同来源刷新时长，不同来源加算"
+    },
+    "stun": {
+      "name": "眩晕",
+      "stack": "refresh",
+      "note": "不能移动/普攻/主动技能；攻击准备暂停"
+    },
+    "root": {
+      "name": "束缚",
+      "stack": "refresh",
+      "note": "停止主动移动，仍可普攻和施放技能"
+    },
+    "time_stop": {
+      "name": "时停",
+      "stack": "refresh",
+      "note": "暂停移动、攻击和位移。受到伤害为零，继续占用阻挡"
+    },
+    "burn": {
+      "name": "灼烧",
+      "stack": "refresh",
+      "note": "保存施加时攻击与伤害提升；立即跳伤并开始周期计时。重复施加替换数值和来源，重置计时"
+    },
+    "poison": {
+      "name": "中毒",
+      "stack": "refresh",
+      "note": "刷新持续时间，保持下一次跳伤时间"
+    },
+    "arrow_wound": {
+      "name": "箭伤",
+      "stack": "refresh",
+      "note": "首次命中一秒后开始跳伤，重复命中只刷新时长，保持下一次跳伤时间"
+    },
+    "flat_attack_up": {"name": "鼓舞攻击", "stack": "refresh", "note": "进入固定攻击加值"},
+    "flat_attack_down": {"name": "削弱攻击", "stack": "refresh", "note": "扣除固定攻击值"},
+    "flat_move_up": {"name": "鼓舞移动", "stack": "refresh", "note": "百分比修正前增加固定移速"},
+    "flat_move_down": {"name": "削弱移动", "stack": "refresh", "note": "百分比修正前扣除固定移速"},
+    "attack_down": {
+      "name": "攻击下降",
+      "stack": "refresh",
+      "note": "进入攻击百分比合计"
+    },
+    "vulnerability": {
+      "name": "易伤",
+      "stack": "refresh",
+      "note": "同来源刷新时长，不同来源加算"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "mode": "user-authorized third-party gpt-image-2 via image_api_compat.py",
+  "impact_source": "output/imagegen/combat/impact-source.png",
+  "impact_grid_detected": [
+    5,
+    3
+  ],
+  "impact_output_grid": [
+    4,
+    4
+  ],
+  "frame_size": 256,
+  "ordinary_projectiles": 9,
+  "aura_source": "output/imagegen/combat/aura-source.png",
+  "aura_animation": "16 phase-looped fixed-foot flame deformations"
+}

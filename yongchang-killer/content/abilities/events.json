@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "note": "M8 事件数值；事件不增加行动点、不触发准备开始、不改变品质权重。",
+  "events": {
+    "EV_A": {
+      "baseHpCost": 2,
+      "goldGain": 80,
+      "abilities": [],
+      "note": "扣 2 大本营生命，获得 80 金币"
+    },
+    "EV_B": {"goldCost": 60, "offerCount": 3},
+    "EV_C": {"rerollHpCost": 1},
+    "EV_D": {
+      "baseHpCost": 2,
+      "copyCount": 3,
+      "abilities": [],
+      "note": "扣 2 大本营生命，从牌组选一张人物卡复制 3 张进牌组"
+    },
+    "EV_E": {"goldCost": 15, "offerCount": 3},
+    "EV_F": {"heal": 3},
+    "EV_G": {"stacksByQuality": {"white": 5, "blue": 10, "gold": 15}},
+    "EV_H": {}
+  }
+}

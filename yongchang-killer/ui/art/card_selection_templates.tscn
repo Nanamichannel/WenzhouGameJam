@@ -1,0 +1,1476 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00002.png" id="1_bysg3"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00003.png" id="2_6t5ju"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00004.png" id="3_s6o4h"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00005.png" id="4_v72u5"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00006.png" id="5_02a5d"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00007.png" id="6_7kr82"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00008.png" id="7_m2vrq"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00009.png" id="8_8ds43"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00010.png" id="9_av0g1"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00011.png" id="10_h8gw5"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00012.png" id="11_y8gkg"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00013.png" id="12_l3gge"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00014.png" id="13_rilme"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00015.png" id="14_hv0sn"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00016.png" id="15_nriv1"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00017.png" id="16_gxw0d"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00018.png" id="17_pjbud"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00019.png" id="18_njr61"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00020.png" id="19_csrli"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00021.png" id="20_3j1l2"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00022.png" id="21_en42h"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00023.png" id="22_fj78d"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00024.png" id="23_57cpa"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00025.png" id="24_wfaub"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00026.png" id="25_ed3e2"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00027.png" id="26_3rx38"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00028.png" id="27_fusy6"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00029.png" id="28_fa6ta"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00030.png" id="29_3qlk5"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00031.png" id="30_ixx2s"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00032.png" id="31_uekmo"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00033.png" id="32_iorqx"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00034.png" id="33_5swhp"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00035.png" id="34_7gny7"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00036.png" id="35_7rjpt"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00037.png" id="36_80lyo"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00038.png" id="37_6q0j1"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00039.png" id="38_sevvh"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00040.png" id="39_w3dqu"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00041.png" id="40_t7cxe"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00042.png" id="41_o3qee"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00043.png" id="42_gq3r7"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00044.png" id="43_iugua"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00045.png" id="44_xv2g4"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00046.png" id="45_d71en"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00047.png" id="46_01u6e"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00048.png" id="47_6mer7"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00049.png" id="48_4jn5m"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00050.png" id="49_uau5v"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00051.png" id="50_q2xln"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00052.png" id="51_eydmp"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00053.png" id="52_qqygi"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00054.png" id="53_bogu5"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00055.png" id="54_tml2v"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00056.png" id="55_gqfls"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00057.png" id="56_cyuan"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00058.png" id="57_8010y"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00059.png" id="58_xmkaa"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00060.png" id="59_rugka"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00061.png" id="60_u6je6"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00062.png" id="61_ls5qr"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00063.png" id="62_5l8hi"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00064.png" id="63_esj84"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00065.png" id="64_2gvlv"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00066.png" id="65_u407j"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00067.png" id="66_rrrvu"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00068.png" id="67_uu01o"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00069.png" id="68_f82dt"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00070.png" id="69_0qp6a"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00071.png" id="70_gf074"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00072.png" id="71_q6qwh"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00073.png" id="72_dlm42"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00074.png" id="73_q6tsg"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00075.png" id="74_iy3h4"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00076.png" id="75_c5hia"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00077.png" id="76_q46wh"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00078.png" id="77_2qjaj"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00079.png" id="78_law7u"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00080.png" id="79_mqhal"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00081.png" id="80_f8ceb"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00082.png" id="81_663sv"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00083.png" id="82_3ejla"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00084.png" id="83_70gd5"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00085.png" id="84_wk3um"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00086.png" id="85_s5hut"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00087.png" id="86_qpqpm"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00088.png" id="87_rr7xg"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00089.png" id="88_30ymy"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00090.png" id="89_osmkl"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00091.png" id="90_ydh2v"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00092.png" id="91_qnlsj"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00093.png" id="92_eutq8"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00094.png" id="93_mksls"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00095.png" id="94_4lru0"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00096.png" id="95_cqcp7"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00097.png" id="96_u17i0"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00098.png" id="97_kfmcc"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00099.png" id="98_q5sb2"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00100.png" id="99_3rsnu"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00101.png" id="100_a70bl"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00102.png" id="101_vuuj5"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00103.png" id="102_laymd"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00104.png" id="103_jcq36"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00105.png" id="104_fbdoy"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00106.png" id="105_404cm"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00107.png" id="106_14wo6"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00108.png" id="107_5otds"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00109.png" id="108_bj4qv"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00110.png" id="109_vd2jw"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00111.png" id="110_lya15"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00112.png" id="111_8x2b6"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00113.png" id="112_mkrdj"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00114.png" id="113_f5wa0"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00115.png" id="114_w53u6"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00116.png" id="115_f2rd7"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00117.png" id="116_5qsqf"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00118.png" id="117_ilxuj"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中金/金选中特效_00119.png" id="118_qaove"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00000.png" id="119_snpeh"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00001.png" id="120_vv6me"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00002.png" id="121_lwdff"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00003.png" id="122_56jtc"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00004.png" id="123_n1h17"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00005.png" id="124_ds06f"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00006.png" id="125_ng7et"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00007.png" id="126_2uvue"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00008.png" id="127_bk2b2"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00009.png" id="128_mmrn2"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00010.png" id="129_6fq2l"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00011.png" id="130_gwykj"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00012.png" id="131_vj7bu"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00013.png" id="132_ai82p"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00014.png" id="133_rbcef"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00015.png" id="134_l2rqn"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00016.png" id="135_ihhrm"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00017.png" id="136_45j1k"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00018.png" id="137_j70rl"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00019.png" id="138_xusoe"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00020.png" id="139_wsqia"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00021.png" id="140_ddnel"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00022.png" id="141_rym7s"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00023.png" id="142_m812f"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00024.png" id="143_ge5r2"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00025.png" id="144_iw2c8"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00026.png" id="145_7di8h"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00027.png" id="146_y6roq"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00028.png" id="147_cj4u7"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00029.png" id="148_5k1vr"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00030.png" id="149_o7jk5"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00031.png" id="150_6d7yg"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00032.png" id="151_bxptx"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00033.png" id="152_rid25"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00034.png" id="153_ya7pp"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00035.png" id="154_xyif1"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00036.png" id="155_8yxns"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00037.png" id="156_ymhgf"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00038.png" id="157_6lbyu"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00039.png" id="158_7gyqg"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00040.png" id="159_leiqb"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00041.png" id="160_xwotx"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00042.png" id="161_6utwm"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00043.png" id="162_5b373"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00044.png" id="163_ejfnl"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00045.png" id="164_asama"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00046.png" id="165_snphl"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00047.png" id="166_beku5"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00048.png" id="167_h0cd6"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00049.png" id="168_17hdt"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00050.png" id="169_xxoij"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00051.png" id="170_cvhgw"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00052.png" id="171_x7yak"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00053.png" id="172_wgfvm"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00054.png" id="173_0fttk"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00055.png" id="174_wjmjo"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00056.png" id="175_2mipe"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00057.png" id="176_uttk3"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00058.png" id="177_atea1"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00059.png" id="178_24jup"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00060.png" id="179_1r48f"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00061.png" id="180_0aucq"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00062.png" id="181_6kd20"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00063.png" id="182_htc7t"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00064.png" id="183_pj3am"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00065.png" id="184_uxram"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00066.png" id="185_bbih5"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00067.png" id="186_5xuek"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00068.png" id="187_jenkh"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00069.png" id="188_2dt1n"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00070.png" id="189_sq83o"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00071.png" id="190_ccmhb"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00072.png" id="191_372hu"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00073.png" id="192_xuomg"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00074.png" id="193_07sv8"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00075.png" id="194_xbsxr"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00076.png" id="195_mtleb"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00077.png" id="196_q3af8"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00078.png" id="197_su6qu"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00079.png" id="198_y7fjg"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00080.png" id="199_wcj8d"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00081.png" id="200_r1oqe"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00082.png" id="201_30s1l"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00083.png" id="202_b7gjl"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00084.png" id="203_qvc13"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00085.png" id="204_5vy5n"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00086.png" id="205_3kmwl"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00087.png" id="206_3d1a4"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00088.png" id="207_jxvnc"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00089.png" id="208_bnn1h"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00090.png" id="209_1hhv2"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00091.png" id="210_by0y2"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00092.png" id="211_q4ir7"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00093.png" id="212_a5uv5"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00094.png" id="213_qp7cg"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00095.png" id="214_sm5f5"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00096.png" id="215_6kk7f"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00097.png" id="216_j6qy2"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00098.png" id="217_i8iy7"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00099.png" id="218_prp1h"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00100.png" id="219_nrtki"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00101.png" id="220_meo8d"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00102.png" id="221_5wxjt"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00103.png" id="222_l3eb3"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00104.png" id="223_irrah"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00105.png" id="224_tv3m4"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00106.png" id="225_0to7c"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00107.png" id="226_17xw6"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00108.png" id="227_vhc0j"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00109.png" id="228_vxyfy"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00110.png" id="229_arwr5"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00111.png" id="230_w6afg"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00112.png" id="231_yv7yo"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00113.png" id="232_acea7"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00114.png" id="233_j8sad"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00115.png" id="234_kerh8"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00116.png" id="235_bv3m8"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中蓝/蓝选中特效_00117.png" id="236_axj0q"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00000.png" id="237_s1sy1"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00001.png" id="238_ko3we"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00002.png" id="239_vybfu"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00003.png" id="240_lnyjm"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00004.png" id="241_xrkr6"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00005.png" id="242_j2hk6"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00006.png" id="243_ydptp"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00007.png" id="244_lky1j"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00008.png" id="245_egwou"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00009.png" id="246_8ujjc"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00010.png" id="247_bngsq"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00011.png" id="248_1nph4"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00012.png" id="249_knqsn"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00013.png" id="250_deo17"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00014.png" id="251_tw537"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00015.png" id="252_h5vlc"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00016.png" id="253_snfkl"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00017.png" id="254_454wh"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00018.png" id="255_h3xn1"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00019.png" id="256_wjnw1"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00020.png" id="257_pyud1"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00021.png" id="258_jwj6v"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00022.png" id="259_7xo7b"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00023.png" id="260_0y7h2"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00024.png" id="261_gioq5"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00025.png" id="262_w8mte"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00026.png" id="263_amx1f"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00027.png" id="264_7bkmk"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00028.png" id="265_qi0ss"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00029.png" id="266_v8uce"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00030.png" id="267_kwybj"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00031.png" id="268_pe8ns"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00032.png" id="269_ni857"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00033.png" id="270_qo6oh"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00034.png" id="271_nnjb4"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00035.png" id="272_bk8vy"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00036.png" id="273_i536v"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00037.png" id="274_g3wk8"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00038.png" id="275_3wn63"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00039.png" id="276_q1uut"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00040.png" id="277_5qed6"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00041.png" id="278_0kf20"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00042.png" id="279_6ksq0"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00043.png" id="280_pakmm"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00044.png" id="281_cowx6"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00045.png" id="282_j1t8i"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00046.png" id="283_y0qlx"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00047.png" id="284_j5vg4"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00048.png" id="285_0k5kh"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00049.png" id="286_qwnua"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00050.png" id="287_qxt7p"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00051.png" id="288_8h4u5"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00052.png" id="289_iew40"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00053.png" id="290_k337b"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00054.png" id="291_8w8ql"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00055.png" id="292_7fhj2"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00056.png" id="293_jgtvh"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00057.png" id="294_6lan5"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00058.png" id="295_ys3me"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00059.png" id="296_ty7mk"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00060.png" id="297_u7vrd"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00061.png" id="298_x46vf"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00062.png" id="299_mb7mi"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00063.png" id="300_5mlt8"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00064.png" id="301_qu3ra"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00065.png" id="302_eguw7"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00066.png" id="303_0kge5"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00067.png" id="304_70yla"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00068.png" id="305_770mc"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00069.png" id="306_b7g8b"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00070.png" id="307_ehw1e"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00071.png" id="308_npi8d"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00072.png" id="309_245ro"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00073.png" id="310_tcun7"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00074.png" id="311_psoeb"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00075.png" id="312_ow7iv"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00076.png" id="313_ksjpd"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00077.png" id="314_fcxk2"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00078.png" id="315_cj5n2"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00079.png" id="316_7gipb"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00080.png" id="317_jo65k"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00081.png" id="318_e5nnk"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00082.png" id="319_8c3rn"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00083.png" id="320_0g4cx"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00084.png" id="321_2jft7"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00085.png" id="322_hih05"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00086.png" id="323_a2vle"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00087.png" id="324_or3vb"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00088.png" id="325_qspre"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00089.png" id="326_owffo"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00090.png" id="327_l1aft"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00091.png" id="328_6etas"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00092.png" id="329_p53qu"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00093.png" id="330_opgya"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00094.png" id="331_ydy5m"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00095.png" id="332_pqhbu"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00096.png" id="333_66fxm"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00097.png" id="334_yx65p"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00098.png" id="335_8rglk"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00099.png" id="336_mdb7n"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00100.png" id="337_fd13w"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00101.png" id="338_kl8y4"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00102.png" id="339_dga8m"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00103.png" id="340_bcbk6"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00104.png" id="341_s1eim"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00105.png" id="342_qn5dm"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00106.png" id="343_0derq"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00107.png" id="344_gf2fc"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00108.png" id="345_exawy"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00109.png" id="346_mkccs"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00110.png" id="347_if1ir"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00111.png" id="348_7pfo4"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00112.png" id="349_s40ho"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00113.png" id="350_olue4"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00114.png" id="351_mvuoq"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00115.png" id="352_poxrk"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00116.png" id="353_4tc58"]
+[ext_resource type="Texture2D" path="res://Cailiao/UI/卡牌/选中白/白选中特效_00117.png" id="354_88wwu"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_esykk"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_bysg3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_6t5ju")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_s6o4h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_v72u5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_02a5d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_7kr82")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_m2vrq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_8ds43")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_av0g1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_h8gw5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_y8gkg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_l3gge")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_rilme")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_hv0sn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_nriv1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_gxw0d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_pjbud")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_njr61")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_csrli")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_3j1l2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_en42h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_fj78d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_57cpa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_wfaub")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_ed3e2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_3rx38")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_fusy6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_fa6ta")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_3qlk5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_ixx2s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_uekmo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_iorqx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_5swhp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_7gny7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_7rjpt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_80lyo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_6q0j1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_sevvh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_w3dqu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_t7cxe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_o3qee")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_gq3r7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_iugua")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_xv2g4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_d71en")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_01u6e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_6mer7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_4jn5m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_uau5v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_q2xln")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_eydmp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_qqygi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_bogu5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_tml2v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_gqfls")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_cyuan")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_8010y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_xmkaa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_rugka")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_u6je6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_ls5qr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("62_5l8hi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("63_esj84")
+}, {
+"duration": 1.0,
+"texture": ExtResource("64_2gvlv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("65_u407j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_rrrvu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("67_uu01o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("68_f82dt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("69_0qp6a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("70_gf074")
+}, {
+"duration": 1.0,
+"texture": ExtResource("71_q6qwh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("72_dlm42")
+}, {
+"duration": 1.0,
+"texture": ExtResource("73_q6tsg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("74_iy3h4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("75_c5hia")
+}, {
+"duration": 1.0,
+"texture": ExtResource("76_q46wh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("77_2qjaj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("78_law7u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("79_mqhal")
+}, {
+"duration": 1.0,
+"texture": ExtResource("80_f8ceb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("81_663sv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("82_3ejla")
+}, {
+"duration": 1.0,
+"texture": ExtResource("83_70gd5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("84_wk3um")
+}, {
+"duration": 1.0,
+"texture": ExtResource("85_s5hut")
+}, {
+"duration": 1.0,
+"texture": ExtResource("86_qpqpm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("87_rr7xg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("88_30ymy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("89_osmkl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("90_ydh2v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("91_qnlsj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("92_eutq8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("93_mksls")
+}, {
+"duration": 1.0,
+"texture": ExtResource("94_4lru0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("95_cqcp7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("96_u17i0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("97_kfmcc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("98_q5sb2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("99_3rsnu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("100_a70bl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("101_vuuj5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("102_laymd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("103_jcq36")
+}, {
+"duration": 1.0,
+"texture": ExtResource("104_fbdoy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("105_404cm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("106_14wo6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("107_5otds")
+}, {
+"duration": 1.0,
+"texture": ExtResource("108_bj4qv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("109_vd2jw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("110_lya15")
+}, {
+"duration": 1.0,
+"texture": ExtResource("111_8x2b6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("112_mkrdj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("113_f5wa0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("114_w53u6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("115_f2rd7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("116_5qsqf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("117_ilxuj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("118_qaove")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 59.99898306808358
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_st2d1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("119_snpeh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("120_vv6me")
+}, {
+"duration": 1.0,
+"texture": ExtResource("121_lwdff")
+}, {
+"duration": 1.0,
+"texture": ExtResource("122_56jtc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("123_n1h17")
+}, {
+"duration": 1.0,
+"texture": ExtResource("124_ds06f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("125_ng7et")
+}, {
+"duration": 1.0,
+"texture": ExtResource("126_2uvue")
+}, {
+"duration": 1.0,
+"texture": ExtResource("127_bk2b2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("128_mmrn2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("129_6fq2l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("130_gwykj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("131_vj7bu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("132_ai82p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("133_rbcef")
+}, {
+"duration": 1.0,
+"texture": ExtResource("134_l2rqn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("135_ihhrm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("136_45j1k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("137_j70rl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("138_xusoe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("139_wsqia")
+}, {
+"duration": 1.0,
+"texture": ExtResource("140_ddnel")
+}, {
+"duration": 1.0,
+"texture": ExtResource("141_rym7s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("142_m812f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("143_ge5r2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("144_iw2c8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("145_7di8h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("146_y6roq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("147_cj4u7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("148_5k1vr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("149_o7jk5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("150_6d7yg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("151_bxptx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("152_rid25")
+}, {
+"duration": 1.0,
+"texture": ExtResource("153_ya7pp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("154_xyif1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("155_8yxns")
+}, {
+"duration": 1.0,
+"texture": ExtResource("156_ymhgf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("157_6lbyu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("158_7gyqg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("159_leiqb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("160_xwotx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("161_6utwm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("162_5b373")
+}, {
+"duration": 1.0,
+"texture": ExtResource("163_ejfnl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("164_asama")
+}, {
+"duration": 1.0,
+"texture": ExtResource("165_snphl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("166_beku5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("167_h0cd6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("168_17hdt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("169_xxoij")
+}, {
+"duration": 1.0,
+"texture": ExtResource("170_cvhgw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("171_x7yak")
+}, {
+"duration": 1.0,
+"texture": ExtResource("172_wgfvm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("173_0fttk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("174_wjmjo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("175_2mipe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("176_uttk3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("177_atea1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("178_24jup")
+}, {
+"duration": 1.0,
+"texture": ExtResource("179_1r48f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("180_0aucq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("181_6kd20")
+}, {
+"duration": 1.0,
+"texture": ExtResource("182_htc7t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("183_pj3am")
+}, {
+"duration": 1.0,
+"texture": ExtResource("184_uxram")
+}, {
+"duration": 1.0,
+"texture": ExtResource("185_bbih5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("186_5xuek")
+}, {
+"duration": 1.0,
+"texture": ExtResource("187_jenkh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("188_2dt1n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("189_sq83o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("190_ccmhb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("191_372hu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("192_xuomg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("193_07sv8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("194_xbsxr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("195_mtleb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("196_q3af8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("197_su6qu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("198_y7fjg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("199_wcj8d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("200_r1oqe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("201_30s1l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("202_b7gjl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("203_qvc13")
+}, {
+"duration": 1.0,
+"texture": ExtResource("204_5vy5n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("205_3kmwl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("206_3d1a4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("207_jxvnc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("208_bnn1h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("209_1hhv2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("210_by0y2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("211_q4ir7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("212_a5uv5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("213_qp7cg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("214_sm5f5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("215_6kk7f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("216_j6qy2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("217_i8iy7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("218_prp1h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("219_nrtki")
+}, {
+"duration": 1.0,
+"texture": ExtResource("220_meo8d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("221_5wxjt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("222_l3eb3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("223_irrah")
+}, {
+"duration": 1.0,
+"texture": ExtResource("224_tv3m4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("225_0to7c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("226_17xw6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("227_vhc0j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("228_vxyfy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("229_arwr5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("230_w6afg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("231_yv7yo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("232_acea7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("233_j8sad")
+}, {
+"duration": 1.0,
+"texture": ExtResource("234_kerh8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("235_bv3m8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("236_axj0q")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 59.9989830680836
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2uljs"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("237_s1sy1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("238_ko3we")
+}, {
+"duration": 1.0,
+"texture": ExtResource("239_vybfu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("240_lnyjm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("241_xrkr6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("242_j2hk6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("243_ydptp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("244_lky1j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("245_egwou")
+}, {
+"duration": 1.0,
+"texture": ExtResource("246_8ujjc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("247_bngsq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("248_1nph4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("249_knqsn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("250_deo17")
+}, {
+"duration": 1.0,
+"texture": ExtResource("251_tw537")
+}, {
+"duration": 1.0,
+"texture": ExtResource("252_h5vlc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("253_snfkl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("254_454wh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("255_h3xn1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("256_wjnw1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("257_pyud1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("258_jwj6v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("259_7xo7b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("260_0y7h2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("261_gioq5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("262_w8mte")
+}, {
+"duration": 1.0,
+"texture": ExtResource("263_amx1f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("264_7bkmk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("265_qi0ss")
+}, {
+"duration": 1.0,
+"texture": ExtResource("266_v8uce")
+}, {
+"duration": 1.0,
+"texture": ExtResource("267_kwybj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("268_pe8ns")
+}, {
+"duration": 1.0,
+"texture": ExtResource("269_ni857")
+}, {
+"duration": 1.0,
+"texture": ExtResource("270_qo6oh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("271_nnjb4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("272_bk8vy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("273_i536v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("274_g3wk8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("275_3wn63")
+}, {
+"duration": 1.0,
+"texture": ExtResource("276_q1uut")
+}, {
+"duration": 1.0,
+"texture": ExtResource("277_5qed6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("278_0kf20")
+}, {
+"duration": 1.0,
+"texture": ExtResource("279_6ksq0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("280_pakmm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("281_cowx6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("282_j1t8i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("283_y0qlx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("284_j5vg4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("285_0k5kh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("286_qwnua")
+}, {
+"duration": 1.0,
+"texture": ExtResource("287_qxt7p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("288_8h4u5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("289_iew40")
+}, {
+"duration": 1.0,
+"texture": ExtResource("290_k337b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("291_8w8ql")
+}, {
+"duration": 1.0,
+"texture": ExtResource("292_7fhj2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("293_jgtvh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("294_6lan5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("295_ys3me")
+}, {
+"duration": 1.0,
+"texture": ExtResource("296_ty7mk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("297_u7vrd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("298_x46vf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("299_mb7mi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("300_5mlt8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("301_qu3ra")
+}, {
+"duration": 1.0,
+"texture": ExtResource("302_eguw7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("303_0kge5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("304_70yla")
+}, {
+"duration": 1.0,
+"texture": ExtResource("305_770mc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("306_b7g8b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("307_ehw1e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("308_npi8d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("309_245ro")
+}, {
+"duration": 1.0,
+"texture": ExtResource("310_tcun7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("311_psoeb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("312_ow7iv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("313_ksjpd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("314_fcxk2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("315_cj5n2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("316_7gipb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("317_jo65k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("318_e5nnk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("319_8c3rn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("320_0g4cx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("321_2jft7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("322_hih05")
+}, {
+"duration": 1.0,
+"texture": ExtResource("323_a2vle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("324_or3vb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("325_qspre")
+}, {
+"duration": 1.0,
+"texture": ExtResource("326_owffo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("327_l1aft")
+}, {
+"duration": 1.0,
+"texture": ExtResource("328_6etas")
+}, {
+"duration": 1.0,
+"texture": ExtResource("329_p53qu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("330_opgya")
+}, {
+"duration": 1.0,
+"texture": ExtResource("331_ydy5m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("332_pqhbu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("333_66fxm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("334_yx65p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("335_8rglk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("336_mdb7n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("337_fd13w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("338_kl8y4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("339_dga8m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("340_bcbk6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("341_s1eim")
+}, {
+"duration": 1.0,
+"texture": ExtResource("342_qn5dm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("343_0derq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("344_gf2fc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("345_exawy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("346_mkccs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("347_if1ir")
+}, {
+"duration": 1.0,
+"texture": ExtResource("348_7pfo4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("349_s40ho")
+}, {
+"duration": 1.0,
+"texture": ExtResource("350_olue4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("351_mvuoq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("352_poxrk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("353_4tc58")
+}, {
+"duration": 1.0,
+"texture": ExtResource("354_88wwu")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 60.00203396725313
+}]
+
+[node name="SelectionTemplates" type="Node2D" unique_id=1992881261]
+
+[node name="金选中特效_[00002-00119]" type="AnimatedSprite2D" parent="." unique_id=958721680]
+z_index = -10
+position = Vector2(598.3856, 368.8789)
+scale = Vector2(1.08, 1.08)
+sprite_frames = SubResource("SpriteFrames_esykk")
+centered = false
+offset = Vector2(-282.5, -363)
+
+[node name="蓝选中特效_[00000-00117]" type="AnimatedSprite2D" parent="." unique_id=84856064]
+z_index = -9
+position = Vector2(962.4215, 366.4574)
+scale = Vector2(1.07, 1.07)
+sprite_frames = SubResource("SpriteFrames_st2d1")
+centered = false
+offset = Vector2(-283.5, -364)
+
+[node name="白选中特效_[00000-00117]" type="AnimatedSprite2D" parent="." unique_id=847819466]
+z_index = -8
+position = Vector2(1320, 821.704)
+sprite_frames = SubResource("SpriteFrames_2uljs")
+centered = false
+offset = Vector2(-283.5, -364)
+
+[node name="金史际" type="Node2D" parent="." unique_id=916403362]
+position = Vector2(960, 1295)
+
+[node name="金王德 拷贝" type="Node2D" parent="." unique_id=1196501936]
+position = Vector2(960, 1295)
+
+[node name="金汤和 拷贝" type="Node2D" parent="." unique_id=376418214]
+position = Vector2(960, 1295)

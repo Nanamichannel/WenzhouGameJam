@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "title": "王沛召集试验",
+  "visibleInMenu": false,
+  "additionalCards": ["B05"],
+  "battles": [
+    {
+      "drawTarget": 4, "actionPoints": 8, "deploySlots": 5, "shop": false, "postBattlePicks": 0,
+      "waves": [
+        {"time": 0, "enemyId": "TANK", "count": 3, "routeId": "R4", "interval": 1.0},
+        {"time": 9, "enemyId": "WARRIOR", "count": 3, "routeId": "R5", "interval": 1.0}
+      ]
+    },
+    {
+      "drawTarget": 4, "actionPoints": 8, "deploySlots": 5, "shop": false, "postBattlePicks": 0,
+      "waves": [
+        {"time": 0, "enemyId": "TANK", "count": 4, "routeId": "R4", "interval": 2.0},
+        {"time": 8, "enemyId": "WARRIOR", "count": 2, "routeId": "R5", "interval": 2.0}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "battle": 1,
+  "baseHp": 10,
+  "seed": 982,
+  "allyDefs": {
+    "TRAINING_WARRIOR_BLOCKER": {"name": "吸血测试盾兵", "hp": 1000, "atk": 8, "interval": 1, "block": 1, "kind": "melee"},
+    "TRAINING_TANK_BLOCKER": {"name": "眩晕测试盾兵", "hp": 1000, "atk": 3, "interval": 1, "block": 1, "kind": "melee"}
+  },
+  "allies": [
+    {"defId": "TRAINING_WARRIOR_BLOCKER", "cell": [9, 8]},
+    {"defId": "TRAINING_TANK_BLOCKER", "cell": [8, 2]}
+  ],
+  "spawns": [
+    {"battle": 1, "time": 0, "enemyId": "WARRIOR", "count": 1, "routeId": "R4", "interval": 0, "mutationSlots": [0]},
+    {"battle": 1, "time": 0, "enemyId": "TANK", "count": 1, "routeId": "R3", "interval": 0, "mutationSlots": [0]}
+  ]
+}

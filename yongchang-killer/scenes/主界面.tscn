@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://tfprolptiag4"]
+
+[ext_resource type="PackedScene" uid="uid://dhabgk4birpfg" path="res://generated/背景.tscn" id="1_gen"]
+[ext_resource type="Script" uid="uid://bcasxlndku5ob" path="res://scripts/ui/mainmenu_controller.gd" id="2_ctl"]
+
+[node name="主界面" type="Node2D" unique_id=194620815]
+script = ExtResource("2_ctl")
+
+[node name="背景" parent="." unique_id=62136700 instance=ExtResource("1_gen")]

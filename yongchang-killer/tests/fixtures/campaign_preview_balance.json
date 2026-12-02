@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "title": "12 节点开发预览",
+  "additionalCards": ["B02", "B03", "B04", "B05", "B07", "B08", "B11", "B12", "B13", "B21", "B22", "B23", "B27", "B31"],
+  "additionalBosses": ["BOSS_B", "BOSS_C"],
+  "events": {"count": 3},
+  "rewards": {"baseGold": 30, "noDamageBase": 10, "noDamageTower": 10},
+  "battles": [
+    {
+      "drawTarget": 4, "actionPoints": 8, "deploySlots": 5, "shop": false, "postBattlePicks": 1,
+      "waves": [
+        {"time": 0, "enemyId": "WARRIOR", "count": 2, "routeId": "R4", "interval": 2},
+        {"time": 8, "enemyId": "ARCHER", "count": 2, "routeId": "R5", "interval": 2}
+      ]
+    },
+    {
+      "drawTarget": 4, "actionPoints": 8, "deploySlots": 5, "shop": false, "postBattlePicks": 2,
+      "waves": [
+        {"time": 0, "enemyId": "WARRIOR", "count": 3, "routeId": "R4", "interval": 2},
+        {"time": 8, "enemyId": "ARCHER", "count": 3, "routeId": "R5", "interval": 2}
+      ]
+    },
+    {
+      "drawTarget": 4, "actionPoints": 8, "deploySlots": 5, "shop": true, "postBattlePicks": 1,
+      "waves": [
+        {"time": 0, "enemyId": "WARRIOR", "count": 3, "routeId": "R3", "interval": 1.5},
+        {"time": 9, "enemyId": "ASSASSIN", "count": 2, "routeId": "R4", "interval": 2},
+        {"time": 19, "enemyId": "ARCHER", "count": 2, "routeId": "R5", "interval": 2}
+      ]
+    },
+    {
+      "drawTarget": 5, "actionPoints": 8, "deploySlots": 5, "shop": false, "postBattlePicks": 1,
+      "waves": [
+        {"time": 0, "enemyId": "WARRIOR", "count": 5, "routeId": "R4", "interval": 3},
+        {"time": 8, "enemyId": "ARCHER", "count": 5, "routeId": "R5", "interval": 3},
+        {"time": 19, "enemyId": "TANK", "count": 3, "routeId": "R3", "interval": 3}
+      ]
+    },
+    {
+      "drawTarget": 5, "actionPoints": 10, "deploySlots": 5, "shop": true, "postBattlePicks": 1,
+      "waves": [
+        {"time": 0, "enemyId": "TANK", "count": 4, "routeId": "R4", "interval": 7},
+        {"time": 8, "enemyId": "WARRIOR", "count": 5, "routeId": "R4", "interval": 5},
+        {"time": 24, "enemyId": "ARCHER", "count": 6, "routeId": "R5", "interval": 5}
+      ]
+    },
+    {
+      "drawTarget": 6, "actionPoints": 10, "deploySlots": 5, "shop": false, "postBattlePicks": 1,
+      "waves": [
+        {"time": 0, "enemyId": "ARCHER", "count": 5, "routeId": "R5", "interval": 6},
+        {"time": 7, "enemyId": "ASSASSIN", "count": 5, "routeId": "R4", "interval": 6},
+        {"time": 18, "enemyId": "TANK", "count": 3, "routeId": "R4", "interval": 9},
+        {"time": 36, "enemyId": "ARCHER", "count": 4, "routeId": "R5", "interval": 6}
+      ]
+    },
+    {
+      "drawTarget": 7, "actionPoints": 10, "deploySlots": 6, "shop": true, "postBattlePicks": 1,
+      "waves": [
+        {"time": 0, "enemyId": "TANK", "count": 5, "routeId": "R4", "interval": 8},
+        {"time": 4, "enemyId": "ARCHER", "count": 5, "routeId": "R5", "interval": 6},
+        {"time": 34, "enemyId": "ARCHER", "count": 5, "routeId": "R4", "interval": 6},
+        {"time": 40, "enemyId": "TANK", "count": 5, "routeId": "R4", "interval": 8},
+        {"time": 64, "enemyId": "ARCHER", "count": 5, "routeId": "R5", "interval": 6}
+      ]
+    },
+    {
+      "drawTarget": 7, "actionPoints": 10, "deploySlots": 6, "shop": false, "postBattlePicks": 1,
+      "waves": [
+        {"time": 0, "enemyId": "TANK", "count": 5, "routeId": "R4", "interval": 9},
+        {"time": 5, "enemyId": "WARRIOR", "count": 5, "routeId": "R4", "interval": 9},
+        {"time": 10, "enemyId": "ARCHER", "count": 5, "routeId": "R5", "interval": 9},
+        {"time": 47, "enemyId": "TANK", "count": 5, "routeId": "R4", "interval": 8},
+        {"time": 51, "enemyId": "WARRIOR", "count": 5, "routeId": "R4", "interval": 8},
+        {"time": 55, "enemyId": "ARCHER", "count": 5, "routeId": "R5", "interval": 8}
+      ]
+    },
+    {
+      "drawTarget": 7, "actionPoints": 10, "deploySlots": 6, "shop": false, "postBattlePicks": 0, "boss": true,
+      "waves": [
+        {"time": 0, "enemyPool": ["BOSS_A", "BOSS_B", "BOSS_C"], "count": 1, "routeId": "R3", "interval": 0},
+        {"time": 6, "enemyId": "WARRIOR", "count": 2, "routeId": "R4", "interval": 1.5},
+        {"time": 16, "enemyId": "ARCHER", "count": 2, "routeId": "R5", "interval": 1},
+        {"time": 26, "enemyId": "TANK", "count": 1, "routeId": "R4", "interval": 0}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "id": "MAP_YONGCHANG",
+  "name": "永昌堡",
+  "layout": "fort",
+  "width": 14,
+  "height": 11,
+  "origin": "D2",
+  "cells": [
+    "RXXXRXXXXXXXXX",
+    "DGXXDXXXXXXXXX",
+    "DGXXDGXXXXXXXX",
+    "DGGGDGXXDDDDDR",
+    "DDDGDGXXDGXXXX",
+    "GGDGDGXXDGXXXX",
+    "XGDDDGGGDGXXXX",
+    "XGGDDDDDDGGGXX",
+    "XXGDDDDDDDDDDR",
+    "XXGGDDGGDDDDDR",
+    "XXXXBDDDDDDDDR"
+  ],
+  "redDoors": [
+    "D2",
+    "H2",
+    "Q5",
+    "Q10",
+    "Q11",
+    "Q12"
+  ],
+  "bases": [
+    "H12"
+  ],
+  "routes": [
+    {
+      "id": "R1",
+      "start": "H2",
+      "end": "H12",
+      "path": [
+        "H2",
+        "H11",
+        "H12"
+      ],
+      "pathXY": [
+        {
+          "cell": "H2",
+          "x": 4,
+          "y": 0
+        },
+        {
+          "cell": "H11",
+          "x": 4,
+          "y": 9
+        },
+        {
+          "cell": "H12",
+          "x": 4,
+          "y": 10
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "start": "D2",
+      "end": "H12",
+      "path": [
+        "D2",
+        "D6",
+        "F6",
+        "F8",
+        "H8",
+        "H11",
+        "H12"
+      ],
+      "pathXY": [
+        {
+          "cell": "D2",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "cell": "D6",
+          "x": 0,
+          "y": 4
+        },
+        {
+          "cell": "F6",
+          "x": 2,
+          "y": 4
+        },
+        {
+          "cell": "F8",
+          "x": 2,
+          "y": 6
+        },
+        {
+          "cell": "H8",
+          "x": 4,
+          "y": 6
+        },
+        {
+          "cell": "H11",
+          "x": 4,
+          "y": 9
+        },
+        {
+          "cell": "H12",
+          "x": 4,
+          "y": 10
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "start": "Q5",
+      "end": "H12",
+      "path": [
+        "Q5",
+        "L5",
+        "L12",
+        "H12"
+      ],
+      "pathXY": [
+        {
+          "cell": "Q5",
+          "x": 13,
+          "y": 3
+        },
+        {
+          "cell": "L5",
+          "x": 8,
+          "y": 3
+        },
+        {
+          "cell": "L12",
+          "x": 8,
+          "y": 10
+        },
+        {
+          "cell": "H12",
+          "x": 4,
+          "y": 10
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "start": "Q10",
+      "end": "H12",
+      "path": [
+        "Q10",
+        "I10",
+        "I11",
+        "H11",
+        "H12"
+      ],
+      "pathXY": [
+        {
+          "cell": "Q10",
+          "x": 13,
+          "y": 8
+        },
+        {
+          "cell": "I10",
+          "x": 5,
+          "y": 8
+        },
+        {
+          "cell": "I11",
+          "x": 5,
+          "y": 9
+        },
+        {
+          "cell": "H11",
+          "x": 4,
+          "y": 9
+        },
+        {
+          "cell": "H12",
+          "x": 4,
+          "y": 10
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "start": "Q11",
+      "end": "H12",
+      "path": [
+        "Q11",
+        "L11",
+        "L10",
+        "H10",
+        "H11",
+        "H12"
+      ],
+      "pathXY": [
+        {
+          "cell": "Q11",
+          "x": 13,
+          "y": 9
+        },
+        {
+          "cell": "L11",
+          "x": 8,
+          "y": 9
+        },
+        {
+          "cell": "L10",
+          "x": 8,
+          "y": 8
+        },
+        {
+          "cell": "H10",
+          "x": 4,
+          "y": 8
+        },
+        {
+          "cell": "H11",
+          "x": 4,
+          "y": 9
+        },
+        {
+          "cell": "H12",
+          "x": 4,
+          "y": 10
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "start": "Q12",
+      "end": "H12",
+      "path": [
+        "Q12",
+        "H12"
+      ],
+      "pathXY": [
+        {
+          "cell": "Q12",
+          "x": 13,
+          "y": 10
+        },
+        {
+          "cell": "H12",
+          "x": 4,
+          "y": 10
+        }
+      ]
+    }
+  ]
+}

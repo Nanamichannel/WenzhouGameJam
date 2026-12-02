@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "title": "选牌门禁试验",
+  "visibleInMenu": false,
+  "additionalCards": ["B01", "B09"],
+  "battles": [
+    {
+      "drawTarget": 4, "actionPoints": 8, "deploySlots": 5, "shop": false, "postBattlePicks": 0,
+      "waves": [
+        {"time": 0, "enemyId": "WARRIOR", "count": 3, "routeId": "R4", "interval": 2}
+      ]
+    }
+  ]
+}

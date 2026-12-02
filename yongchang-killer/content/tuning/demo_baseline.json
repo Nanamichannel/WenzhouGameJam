@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "status": "placeholder",
+  "note": "M0 只验证加载与热重载；数值会在 M1/M10 调整。改完按 F5。",
+  "run": {
+    "statScale": 4.0,
+    "startGold": 40,
+    "baseHp": 10,
+    "handCapacity": 10,
+    "additionalMergeEnabled": false
+  },
+  "debug": {
+    "showFps": true
+  }
+}

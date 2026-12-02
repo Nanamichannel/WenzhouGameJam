@@ -1,0 +1,2502 @@
+{
+  "schemaVersion": 2.0,
+  "generatedAt": "2026-11-30T10:42:53",
+  "source": "数值表和关卡数据.xlsx",
+  "map": {
+    "id": "MAP_YONGCHANG",
+    "name": "永昌堡",
+    "width": 13.0,
+    "height": 11.0,
+    "origin": "D2",
+    "cells": [
+      "RXXXXRXXXXXXX",
+      "DGXXDDXXXXXXX",
+      "DGXXDGXXDDDDR",
+      "DGGGDGXXDXXXX",
+      "DDDDDGXXDGXXX",
+      "GGGDDGXXDGXXX",
+      "XXGDDGXXDGXXX",
+      "XXGDDDGGDGGGX",
+      "XXGDDDDDDDDDR",
+      "XXXGBDGGDDDDR",
+      "XXXXBDDDDDDDR"
+    ],
+    "redDoors": [
+      "D2",
+      "I2",
+      "P4",
+      "P10",
+      "P11",
+      "P12"
+    ],
+    "bases": [
+      "H11",
+      "H12"
+    ],
+    "routes": [
+      {
+        "id": "R1",
+        "start": "I2",
+        "path": [
+          "I2",
+          "I3",
+          "H3",
+          "H9",
+          "H11"
+        ],
+        "pathXY": [
+          {
+            "cell": "I2",
+            "x": 5.0,
+            "y": 0.0
+          },
+          {
+            "cell": "I3",
+            "x": 5.0,
+            "y": 1.0
+          },
+          {
+            "cell": "H3",
+            "x": 4.0,
+            "y": 1.0
+          },
+          {
+            "cell": "H9",
+            "x": 4.0,
+            "y": 7.0
+          },
+          {
+            "cell": "H11",
+            "x": 4.0,
+            "y": 9.0
+          }
+        ],
+        "end": "H11",
+        "note": "上路；I2 红门进，H11 大本营"
+      },
+      {
+        "id": "R2",
+        "start": "D6",
+        "path": [
+          "D6",
+          "G6",
+          "G10",
+          "H10",
+          "H11"
+        ],
+        "pathXY": [
+          {
+            "cell": "D6",
+            "x": 0.0,
+            "y": 4.0
+          },
+          {
+            "cell": "G6",
+            "x": 3.0,
+            "y": 4.0
+          },
+          {
+            "cell": "G10",
+            "x": 3.0,
+            "y": 8.0
+          },
+          {
+            "cell": "H10",
+            "x": 4.0,
+            "y": 8.0
+          },
+          {
+            "cell": "H11",
+            "x": 4.0,
+            "y": 9.0
+          }
+        ],
+        "end": "H11",
+        "note": "左路；D6 红门进，H11 大本营"
+      },
+      {
+        "id": "R3",
+        "start": "P4",
+        "path": [
+          "P4",
+          "L4",
+          "L12",
+          "H12"
+        ],
+        "pathXY": [
+          {
+            "cell": "P4",
+            "x": 12.0,
+            "y": 2.0
+          },
+          {
+            "cell": "L4",
+            "x": 8.0,
+            "y": 2.0
+          },
+          {
+            "cell": "L12",
+            "x": 8.0,
+            "y": 10.0
+          },
+          {
+            "cell": "H12",
+            "x": 4.0,
+            "y": 10.0
+          }
+        ],
+        "end": "H12",
+        "note": "右上；P4 红门进，H12 大本营"
+      },
+      {
+        "id": "R4",
+        "start": "P10",
+        "path": [
+          "P10",
+          "I10",
+          "I11",
+          "H11"
+        ],
+        "pathXY": [
+          {
+            "cell": "P10",
+            "x": 12.0,
+            "y": 8.0
+          },
+          {
+            "cell": "I10",
+            "x": 5.0,
+            "y": 8.0
+          },
+          {
+            "cell": "I11",
+            "x": 5.0,
+            "y": 9.0
+          },
+          {
+            "cell": "H11",
+            "x": 4.0,
+            "y": 9.0
+          }
+        ],
+        "end": "H11",
+        "note": "右中；P10 红门进，H11 大本营"
+      },
+      {
+        "id": "R5",
+        "start": "P11",
+        "path": [
+          "P11",
+          "M11",
+          "M10",
+          "H10",
+          "H11"
+        ],
+        "pathXY": [
+          {
+            "cell": "P11",
+            "x": 12.0,
+            "y": 9.0
+          },
+          {
+            "cell": "M11",
+            "x": 9.0,
+            "y": 9.0
+          },
+          {
+            "cell": "M10",
+            "x": 9.0,
+            "y": 8.0
+          },
+          {
+            "cell": "H10",
+            "x": 4.0,
+            "y": 8.0
+          },
+          {
+            "cell": "H11",
+            "x": 4.0,
+            "y": 9.0
+          }
+        ],
+        "end": "H11",
+        "note": "右下；P11 红门进，H11 大本营"
+      },
+      {
+        "id": "R6",
+        "start": "P12",
+        "path": [
+          "P12",
+          "H12"
+        ],
+        "pathXY": [
+          {
+            "cell": "P12",
+            "x": 12.0,
+            "y": 10.0
+          },
+          {
+            "cell": "H12",
+            "x": 4.0,
+            "y": 10.0
+          }
+        ],
+        "end": "H12",
+        "note": "最下横路；P12 红门进，H12 大本营"
+      }
+    ]
+  },
+  "progression": [
+    {
+      "battle": 1,
+      "nodeType": "普通",
+      "nodeTypeId": "battle",
+      "drawTarget": 4,
+      "actionPoints": 8,
+      "deploySlots": 10,
+      "shop": false,
+      "postBattlePicks": 1,
+      "rewards": {
+        "baseGold": 60,
+        "baseNoDamage": 30,
+        "towerNoDamage": 30,
+        "cap": 90
+      },
+      "mapId": "MAP_YONGCHANG",
+      "encounterId": "E01",
+      "enemyCap": 0,
+      "note": "",
+      "mutationRate": 0,
+      "enemyHpMultiplier": 0.5,
+      "enemyAtkMultiplier": 0.5
+    },
+    {
+      "battle": 2,
+      "nodeType": "普通",
+      "nodeTypeId": "battle",
+      "drawTarget": 4,
+      "actionPoints": 8,
+      "deploySlots": 10,
+      "shop": false,
+      "postBattlePicks": 2,
+      "rewards": {
+        "baseGold": 60,
+        "baseNoDamage": 30,
+        "towerNoDamage": 30,
+        "cap": 90
+      },
+      "mapId": "MAP_YONGCHANG",
+      "encounterId": "E02",
+      "enemyCap": 0,
+      "note": "",
+      "mutationRate": 0
+    },
+    {
+      "battle": 3,
+      "nodeType": "普通",
+      "nodeTypeId": "battle",
+      "drawTarget": 4,
+      "actionPoints": 8,
+      "deploySlots": 10,
+      "shop": true,
+      "postBattlePicks": 1,
+      "rewards": {
+        "baseGold": 60,
+        "baseNoDamage": 30,
+        "towerNoDamage": 30,
+        "cap": 90
+      },
+      "mapId": "MAP_YONGCHANG",
+      "encounterId": "E03",
+      "enemyCap": 0,
+      "note": "",
+      "mutationRate": 0
+    },
+    {
+      "battle": 4,
+      "nodeType": "普通",
+      "nodeTypeId": "battle",
+      "drawTarget": 5,
+      "actionPoints": 8,
+      "deploySlots": 10,
+      "shop": false,
+      "postBattlePicks": 1,
+      "rewards": {
+        "baseGold": 60,
+        "baseNoDamage": 30,
+        "towerNoDamage": 30,
+        "cap": 90
+      },
+      "mapId": "MAP_YONGCHANG",
+      "encounterId": "E04",
+      "enemyCap": 0,
+      "note": "",
+      "mutationRate": 0,
+      "enemyHpMultiplier": 1.2,
+      "enemyAtkMultiplier": 1.2
+    },
+    {
+      "battle": 5,
+      "nodeType": "普通",
+      "nodeTypeId": "battle",
+      "drawTarget": 5,
+      "actionPoints": 10,
+      "deploySlots": 10,
+      "shop": true,
+      "postBattlePicks": 1,
+      "rewards": {
+        "baseGold": 60,
+        "baseNoDamage": 30,
+        "towerNoDamage": 30,
+        "cap": 90
+      },
+      "mapId": "MAP_YONGCHANG",
+      "encounterId": "E05",
+      "enemyCap": 0,
+      "note": "",
+      "mutationRate": 5,
+      "enemyHpMultiplier": 1.5,
+      "enemyAtkMultiplier": 1.5
+    },
+    {
+      "battle": 6,
+      "nodeType": "普通",
+      "nodeTypeId": "battle",
+      "drawTarget": 6,
+      "actionPoints": 10,
+      "deploySlots": 10,
+      "shop": false,
+      "postBattlePicks": 1,
+      "rewards": {
+        "baseGold": 60,
+        "baseNoDamage": 30,
+        "towerNoDamage": 30,
+        "cap": 90
+      },
+      "mapId": "MAP_YONGCHANG",
+      "encounterId": "E06",
+      "enemyCap": 0,
+      "note": "",
+      "mutationRate": 8,
+      "enemyHpMultiplier": 1.5,
+      "enemyAtkMultiplier": 1.5
+    },
+    {
+      "battle": 7,
+      "nodeType": "普通",
+      "nodeTypeId": "battle",
+      "drawTarget": 7,
+      "actionPoints": 10,
+      "deploySlots": 10,
+      "shop": true,
+      "postBattlePicks": 1,
+      "rewards": {
+        "baseGold": 90,
+        "baseNoDamage": 30,
+        "towerNoDamage": 30,
+        "cap": 120
+      },
+      "mapId": "MAP_YONGCHANG",
+      "encounterId": "E07",
+      "enemyCap": 0,
+      "note": "",
+      "mutationRate": 10,
+      "enemyHpMultiplier": 2,
+      "enemyAtkMultiplier": 2
+    },
+    {
+      "battle": 8,
+      "nodeType": "普通",
+      "nodeTypeId": "battle",
+      "drawTarget": 7,
+      "actionPoints": 10,
+      "deploySlots": 10,
+      "shop": false,
+      "postBattlePicks": 1,
+      "rewards": {
+        "baseGold": 90,
+        "baseNoDamage": 30,
+        "towerNoDamage": 30,
+        "cap": 120
+      },
+      "mapId": "MAP_YONGCHANG",
+      "encounterId": "E08",
+      "enemyCap": 0,
+      "note": "",
+      "mutationRate": 12,
+      "enemyHpMultiplier": 2,
+      "enemyAtkMultiplier": 2
+    },
+    {
+      "battle": 9,
+      "nodeType": "Boss",
+      "nodeTypeId": "boss",
+      "drawTarget": 7,
+      "actionPoints": 10,
+      "deploySlots": 10,
+      "shop": false,
+      "postBattlePicks": 0,
+      "rewards": {
+        "baseGold": 90,
+        "baseNoDamage": 30,
+        "towerNoDamage": 30,
+        "cap": 120
+      },
+      "mapId": "MAP_YONGCHANG",
+      "encounterId": "E09",
+      "enemyCap": 0,
+      "note": "",
+      "mutationRate": 15
+    }
+  ],
+  "nodeLayout": [
+    {
+      "index": 1.0,
+      "type": "战斗",
+      "typeId": "battle",
+      "battle": 1.0,
+      "eventId": "",
+      "note": ""
+    },
+    {
+      "index": 2.0,
+      "type": "战斗",
+      "typeId": "battle",
+      "battle": 2.0,
+      "eventId": "",
+      "note": ""
+    },
+    {
+      "index": 3.0,
+      "type": "事件",
+      "typeId": "event",
+      "battle": 0.0,
+      "eventId": "随机",
+      "note": "从 A-H 抽 3 个不重复事件"
+    },
+    {
+      "index": 4.0,
+      "type": "战斗",
+      "typeId": "battle",
+      "battle": 3.0,
+      "eventId": "",
+      "note": "第 3 场，准备开放商店"
+    },
+    {
+      "index": 5.0,
+      "type": "战斗",
+      "typeId": "battle",
+      "battle": 4.0,
+      "eventId": "",
+      "note": ""
+    },
+    {
+      "index": 6.0,
+      "type": "事件",
+      "typeId": "event",
+      "battle": 0.0,
+      "eventId": "随机",
+      "note": ""
+    },
+    {
+      "index": 7.0,
+      "type": "战斗",
+      "typeId": "battle",
+      "battle": 5.0,
+      "eventId": "",
+      "note": "第 5 场，准备开放商店"
+    },
+    {
+      "index": 8.0,
+      "type": "事件",
+      "typeId": "event",
+      "battle": 0.0,
+      "eventId": "随机",
+      "note": ""
+    },
+    {
+      "index": 9.0,
+      "type": "战斗",
+      "typeId": "battle",
+      "battle": 6.0,
+      "eventId": "",
+      "note": ""
+    },
+    {
+      "index": 10.0,
+      "type": "战斗",
+      "typeId": "battle",
+      "battle": 7.0,
+      "eventId": "",
+      "note": "第 7 场，准备开放商店"
+    },
+    {
+      "index": 11.0,
+      "type": "战斗",
+      "typeId": "battle",
+      "battle": 8.0,
+      "eventId": "",
+      "note": ""
+    },
+    {
+      "index": 12.0,
+      "type": "Boss",
+      "typeId": "boss",
+      "battle": 9.0,
+      "eventId": "",
+      "note": "第 9 次战斗"
+    }
+  ],
+  "spawns": [
+    {
+      "battle": 1.0,
+      "time": 15.0,
+      "enemyId": "WARRIOR",
+      "count": 2.0,
+      "routeId": "R4",
+      "interval": 2.0,
+      "note": "旧表 C17",
+      "source": "A5",
+      "row": 5.0
+    },
+    {
+      "battle": 1.0,
+      "time": 15.0,
+      "enemyId": "WARRIOR",
+      "count": 2.0,
+      "routeId": "R5",
+      "interval": 2.0,
+      "note": "旧表 D17",
+      "source": "A6",
+      "row": 6.0
+    },
+    {
+      "battle": 1.0,
+      "time": 15.0,
+      "enemyId": "WARRIOR",
+      "count": 2.0,
+      "routeId": "R6",
+      "interval": 2.0,
+      "note": "旧表 E17",
+      "source": "A7",
+      "row": 7.0
+    },
+    {
+      "battle": 1.0,
+      "time": 40.0,
+      "enemyId": "TANK",
+      "count": 1.0,
+      "routeId": "R4",
+      "interval": 0.0,
+      "note": "旧表 F14",
+      "source": "A8",
+      "row": 8.0
+    },
+    {
+      "battle": 1.0,
+      "time": 40.0,
+      "enemyId": "TANK",
+      "count": 1.0,
+      "routeId": "R5",
+      "interval": 0.0,
+      "note": "旧表 G14",
+      "source": "A9",
+      "row": 9.0
+    },
+    {
+      "battle": 1.0,
+      "time": 40.0,
+      "enemyId": "TANK",
+      "count": 1.0,
+      "routeId": "R6",
+      "interval": 0.0,
+      "note": "旧表 H14",
+      "source": "A10",
+      "row": 10.0
+    },
+    {
+      "battle": 1.0,
+      "time": 45.0,
+      "enemyId": "ARCHER",
+      "count": 1.0,
+      "routeId": "R4",
+      "interval": 0.0,
+      "note": "旧表 I16",
+      "source": "A11",
+      "row": 11.0
+    },
+    {
+      "battle": 1.0,
+      "time": 45.0,
+      "enemyId": "ARCHER",
+      "count": 1.0,
+      "routeId": "R4",
+      "interval": 0.0,
+      "note": "旧表 J16",
+      "source": "A12",
+      "row": 12.0
+    },
+    {
+      "battle": 1.0,
+      "time": 45.0,
+      "enemyId": "ARCHER",
+      "count": 1.0,
+      "routeId": "R4",
+      "interval": 0.0,
+      "note": "旧表 K16",
+      "source": "A13",
+      "row": 13.0
+    },
+    {
+      "battle": 1.0,
+      "time": 50.0,
+      "enemyId": "SUPPORT",
+      "count": 1.0,
+      "routeId": "R4",
+      "interval": 0.0,
+      "note": "旧表 L18",
+      "source": "A14",
+      "row": 14.0
+    },
+    {
+      "battle": 1.0,
+      "time": 50.0,
+      "enemyId": "SUPPORT",
+      "count": 1.0,
+      "routeId": "R5",
+      "interval": 0.0,
+      "note": "旧表 M18",
+      "source": "A15",
+      "row": 15.0
+    },
+    {
+      "battle": 1.0,
+      "time": 50.0,
+      "enemyId": "SUPPORT",
+      "count": 1.0,
+      "routeId": "R6",
+      "interval": 0.0,
+      "note": "旧表 N18",
+      "source": "A16",
+      "row": 16.0
+    },
+    {
+      "battle": 1.0,
+      "time": 60.0,
+      "enemyId": "ASSASSIN",
+      "count": 2.0,
+      "routeId": "R4",
+      "interval": 2.0,
+      "note": "旧表 O15",
+      "source": "A17",
+      "row": 17.0
+    },
+    {
+      "battle": 1.0,
+      "time": 60.0,
+      "enemyId": "ASSASSIN",
+      "count": 2.0,
+      "routeId": "R5",
+      "interval": 2.0,
+      "note": "旧表 P15",
+      "source": "A18",
+      "row": 18.0
+    },
+    {
+      "battle": 1.0,
+      "time": 60.0,
+      "enemyId": "ASSASSIN",
+      "count": 2.0,
+      "routeId": "R6",
+      "interval": 2.0,
+      "note": "旧表 Q15",
+      "source": "A19",
+      "row": 19.0
+    }
+  ],
+  "enemies": [
+    {
+      "id": "WARRIOR",
+      "name": "战士",
+      "kind": "普通",
+      "hpBase": 50.0,
+      "hpAdd": 50.0,
+      "atkBase": 10.0,
+      "atkAdd": 10.0,
+      "speed": 0.5,
+      "intervalBase": 1.5,
+      "intervalAdd": 0.0,
+      "rangeType": "阻挡",
+      "rangeParam": 0.0,
+      "block": 0,
+      "tags": [
+        "高伤",
+        "吸血",
+        "生命"
+      ],
+      "skill1": "吸血",
+      "skill1Param": "每次 +10",
+      "skill2": "",
+      "skill2Param": "",
+      "plusMinusNote": "待定",
+      "note": "加号前后含义未定；不能直接合并为 100 生命/20 攻击"
+    },
+    {
+      "id": "ARCHER",
+      "name": "射手",
+      "kind": "普通",
+      "hpBase": 40.0,
+      "hpAdd": 0.0,
+      "atkBase": 15.0,
+      "atkAdd": 15.0,
+      "speed": 0.5,
+      "intervalBase": 1.5,
+      "intervalAdd": 0.0,
+      "rangeType": "药配",
+      "rangeParam": 6.0,
+      "block": 0,
+      "tags": [
+        "范围伤害",
+        "持续伤害",
+        "高伤"
+      ],
+      "skill1": "持续伤害",
+      "skill1Param": "5/秒",
+      "skill2": "周围八格范围伤害",
+      "skill2Param": "数值/中心待定",
+      "plusMinusNote": "攻击加号待定",
+      "note": "毒持续时间、重叠方式待定"
+    },
+    {
+      "id": "ASSASSIN",
+      "name": "刺客",
+      "kind": "普通",
+      "hpBase": 60.0,
+      "hpAdd": 0.0,
+      "atkBase": 15.0,
+      "atkAdd": 0.0,
+      "speed": 1.0,
+      "intervalBase": 1.0,
+      "intervalAdd": -0.25,
+      "rangeType": "阻挡",
+      "rangeParam": 0.0,
+      "block": 0,
+      "tags": [
+        "加速",
+        "负嘲讽",
+        "闪现"
+      ],
+      "skill1": "闪现",
+      "skill1Param": "每 10 秒 1 格",
+      "skill2": "",
+      "skill2Param": "",
+      "plusMinusNote": "间隔减号待定",
+      "note": "闪现朝向、越阻挡、非法落点待定"
+    },
+    {
+      "id": "TANK",
+      "name": "肉盾",
+      "kind": "普通",
+      "hpBase": 100.0,
+      "hpAdd": 100.0,
+      "atkBase": 10.0,
+      "atkAdd": 0.0,
+      "speed": 0.5,
+      "intervalBase": 2.0,
+      "intervalAdd": 0.0,
+      "rangeType": "阻挡",
+      "rangeParam": 0.0,
+      "block": 0,
+      "tags": [
+        "高生命",
+        "嘲讽",
+        "眩晕"
+      ],
+      "skill1": "眩晕",
+      "skill1Param": "每 15 秒眩晕 5 秒",
+      "skill2": "",
+      "skill2Param": "",
+      "plusMinusNote": "生命加号待定",
+      "note": "眩晕目标、范围待定"
+    },
+    {
+      "id": "SUPPORT",
+      "name": "辅助",
+      "kind": "普通",
+      "hpBase": 50.0,
+      "hpAdd": 0.0,
+      "atkBase": 10.0,
+      "atkAdd": 0.0,
+      "speed": 0.5,
+      "intervalBase": 2.0,
+      "intervalAdd": 0.0,
+      "rangeType": "八格",
+      "rangeParam": 8.0,
+      "block": 0,
+      "tags": [
+        "鼓舞",
+        "召唤",
+        "削弱"
+      ],
+      "skill1": "鼓舞 / 削弱",
+      "skill1Param": "+0.2 移速 / +5 攻；-5 攻 / -0.2 移速",
+      "skill2": "召唤",
+      "skill2Param": "10 生命、嘲讽、不移动、不攻击",
+      "plusMinusNote": "",
+      "note": "三效果是否同体、目标/范围/时长、召唤间隔待定"
+    },
+    {
+      "id": "BOSS_A",
+      "name": "Boss A",
+      "kind": "Boss",
+      "hpBase": 5000.0,
+      "hpAdd": 0.0,
+      "atkBase": 50.0,
+      "atkAdd": 0.0,
+      "speed": 0.5,
+      "intervalBase": 2.0,
+      "intervalAdd": 0.0,
+      "rangeType": "八格",
+      "rangeParam": 8.0,
+      "block": 0,
+      "tags": [
+        "Boss",
+        "高伤"
+      ],
+      "skill1": "八格范围伤害",
+      "skill1Param": "50 伤害 / CD20 / 至少 2 我方",
+      "skill2": "阻挡重击",
+      "skill2Param": "150 伤害 / CD20",
+      "plusMinusNote": "",
+      "note": "半血锁血无敌 10 秒；之后间隔减半、移速翻倍"
+    },
+    {
+      "id": "BOSS_B",
+      "name": "Boss B",
+      "kind": "Boss",
+      "hpBase": 7500.0,
+      "hpAdd": 0.0,
+      "atkBase": 40.0,
+      "atkAdd": 0.0,
+      "speed": 0.4,
+      "intervalBase": 3.0,
+      "intervalAdd": 0.0,
+      "rangeType": "药配",
+      "rangeParam": 6.0,
+      "block": 0,
+      "tags": [
+        "Boss",
+        "持续伤害"
+      ],
+      "skill1": "中毒",
+      "skill1Param": "10/秒",
+      "skill2": "范围减攻",
+      "skill2Param": "攻击减半 / 10 秒 / CD20",
+      "plusMinusNote": "",
+      "note": "半血锁血无敌 5 秒；之后每秒回血 50"
+    },
+    {
+      "id": "BOSS_C",
+      "name": "Boss C",
+      "kind": "Boss",
+      "hpBase": 6000.0,
+      "hpAdd": 0.0,
+      "atkBase": 40.0,
+      "atkAdd": 0.0,
+      "speed": 0.3,
+      "intervalBase": 2.5,
+      "intervalAdd": 0.0,
+      "rangeType": "药配",
+      "rangeParam": 6.0,
+      "block": 0,
+      "tags": [
+        "Boss",
+        "召唤"
+      ],
+      "skill1": "召唤",
+      "skill1Param": "每 10 秒 / 难度 1+召唤次数",
+      "skill2": "存活敌怪增益",
+      "skill2Param": "每存活 +2 攻 / +5 每秒回血",
+      "plusMinusNote": "",
+      "note": "半血无敌 5 秒；之后额外召唤一次"
+    }
+  ],
+  "bosses": [
+    {
+      "id": "BOSS_A",
+      "name": "Boss A",
+      "skill1": "八格范围伤害",
+      "cd1": 20.0,
+      "param1": "50 伤害；范围内至少 2 个我方",
+      "skill2": "阻挡重击",
+      "cd2": 20.0,
+      "param2": "150 伤害",
+      "halfThreshold": 0.5,
+      "invuln": 10.0,
+      "afterHalf": "攻击间隔减半、移速翻倍",
+      "detail": "半血只触发一次；技能首次时点待定",
+      "weight": 1,
+      "note": "高伤害、较低生命"
+    },
+    {
+      "id": "BOSS_B",
+      "name": "Boss B",
+      "skill1": "中毒",
+      "cd1": 0.0,
+      "param1": "10/秒；持续/重叠待定",
+      "skill2": "范围减攻",
+      "cd2": 20.0,
+      "param2": "攻击减半 10 秒",
+      "halfThreshold": 0.5,
+      "invuln": 5.0,
+      "afterHalf": "每秒回血 50",
+      "detail": "减攻首次时点、减半算法待定",
+      "weight": 1,
+      "note": "高生命、持续伤害"
+    },
+    {
+      "id": "BOSS_C",
+      "name": "Boss C",
+      "skill1": "召唤",
+      "cd1": 10.0,
+      "param1": "每 10 秒；难度=1+召唤次数",
+      "skill2": "存活敌怪增益",
+      "cd2": 0.0,
+      "param2": "每存活 +2 攻 / +5 每秒回血",
+      "halfThreshold": 0.5,
+      "invuln": 5.0,
+      "afterHalf": "额外召唤一次",
+      "detail": "计数起点、超难度 7、召唤位置待定",
+      "weight": 1,
+      "note": "召唤、兼顾生存与输出"
+    }
+  ],
+  "cards": [
+    {
+      "id": "B01",
+      "name": "杜槐",
+      "quality": "金",
+      "qualityId": "gold",
+      "class": "辅助",
+      "hp1": 100.0,
+      "hp2": 140.0,
+      "atk1": 30.0,
+      "atk2": 42.0,
+      "interval": 1.5,
+      "block": 0,
+      "pacts": [
+        "献祭"
+      ],
+      "deployCost": 3,
+      "mergeCost": 2,
+      "priceThree": 210,
+      "priceSingle": 80,
+      "sellFull": 40,
+      "sellZero": 8,
+      "skillId": "B01",
+      "note": "",
+      "rangeDiameter": 6.0
+    },
+    {
+      "id": "B02",
+      "name": "王德",
+      "quality": "金",
+      "qualityId": "gold",
+      "class": "射手",
+      "hp1": 90.0,
+      "hp2": 126.0,
+      "atk1": 40.0,
+      "atk2": 56.0,
+      "interval": 1.5,
+      "block": 0,
+      "pacts": [
+        "杀人书"
+      ],
+      "deployCost": 3,
+      "mergeCost": 2,
+      "priceThree": 210,
+      "priceSingle": 80,
+      "sellFull": 40,
+      "sellZero": 8,
+      "skillId": "B02",
+      "note": "",
+      "rangeDiameter": 3.0
+    },
+    {
+      "id": "B03",
+      "name": "史际",
+      "quality": "金",
+      "qualityId": "gold",
+      "class": "肉盾",
+      "hp1": 250.0,
+      "hp2": 350.0,
+      "atk1": 20.0,
+      "atk2": 28.0,
+      "interval": 2.0,
+      "block": 3,
+      "pacts": [
+        "回合"
+      ],
+      "deployCost": 3,
+      "mergeCost": 2,
+      "priceThree": 210,
+      "priceSingle": 80,
+      "sellFull": 40,
+      "sellZero": 8,
+      "skillId": "B03",
+      "note": "站场给自身和身前相邻加层",
+      "rangeDiameter": 1.0
+    },
+    {
+      "id": "B04",
+      "name": "汤和",
+      "quality": "金",
+      "qualityId": "gold",
+      "class": "战士",
+      "hp1": 200.0,
+      "hp2": 280.0,
+      "atk1": 40.0,
+      "atk2": 56.0,
+      "interval": 1.5,
+      "block": 2,
+      "pacts": [
+        "商店"
+      ],
+      "deployCost": 3,
+      "mergeCost": 2,
+      "priceThree": 210,
+      "priceSingle": 80,
+      "sellFull": 40,
+      "sellZero": 8,
+      "skillId": "B04",
+      "note": "商店回合每满 20 金币 +1 层",
+      "rangeDiameter": 3.0
+    },
+    {
+      "id": "B05",
+      "name": "王沛",
+      "quality": "金",
+      "qualityId": "gold",
+      "class": "射手",
+      "hp1": 100.0,
+      "hp2": 140.0,
+      "atk1": 30.0,
+      "atk2": 42.0,
+      "interval": 1.5,
+      "block": 0,
+      "pacts": [
+        "攻速",
+        "攻击"
+      ],
+      "deployCost": 3,
+      "mergeCost": 2,
+      "priceThree": 210,
+      "priceSingle": 80,
+      "sellFull": 40,
+      "sellZero": 8,
+      "skillId": "B05",
+      "note": "死亡同时叠攻速 5 / 攻击 5",
+      "rangeDiameter": 6.0
+    },
+    {
+      "id": "B06",
+      "name": "王名世",
+      "quality": "金",
+      "qualityId": "gold",
+      "class": "战士",
+      "hp1": 180.0,
+      "hp2": 252.0,
+      "atk1": 50.0,
+      "atk2": 70.0,
+      "interval": 2.0,
+      "block": 2,
+      "pacts": [
+        "生命",
+        "回转"
+      ],
+      "deployCost": 3,
+      "mergeCost": 2,
+      "priceThree": 210,
+      "priceSingle": 80,
+      "sellFull": 40,
+      "sellZero": 8,
+      "skillId": "B06",
+      "note": "不直接叠层，保留双盟约",
+      "rangeDiameter": 3.0
+    },
+    {
+      "id": "B07",
+      "name": "王诤",
+      "quality": "金",
+      "qualityId": "gold",
+      "class": "辅助",
+      "hp1": 100.0,
+      "hp2": 140.0,
+      "atk1": 40.0,
+      "atk2": 56.0,
+      "interval": 1.0,
+      "block": 0,
+      "pacts": [
+        "回合"
+      ],
+      "deployCost": 3,
+      "mergeCost": 2,
+      "priceThree": 210,
+      "priceSingle": 80,
+      "sellFull": 40,
+      "sellZero": 8,
+      "skillId": "B07",
+      "note": "站场给自身和身后相邻加层",
+      "rangeDiameter": 6.0
+    },
+    {
+      "id": "B08",
+      "name": "王叔臬",
+      "quality": "金",
+      "qualityId": "gold",
+      "class": "战士",
+      "hp1": 150.0,
+      "hp2": 210.0,
+      "atk1": 50.0,
+      "atk2": 70.0,
+      "interval": 1.5,
+      "block": 2,
+      "pacts": [
+        "商店"
+      ],
+      "deployCost": 3,
+      "mergeCost": 2,
+      "priceThree": 210,
+      "priceSingle": 80,
+      "sellFull": 40,
+      "sellZero": 8,
+      "skillId": "B08",
+      "note": "商店消费每满 20 金币 +1 回转",
+      "rangeDiameter": 3.0
+    },
+    {
+      "id": "B09",
+      "name": "祭契·杜槐",
+      "quality": "蓝",
+      "qualityId": "blue",
+      "class": "射手",
+      "hp1": 80.0,
+      "hp2": 112.0,
+      "atk1": 30.0,
+      "atk2": 42.0,
+      "interval": 1.5,
+      "block": 0,
+      "pacts": [
+        "献祭"
+      ],
+      "deployCost": 2,
+      "mergeCost": 1,
+      "priceThree": 90,
+      "priceSingle": 30,
+      "sellFull": 15,
+      "sellZero": 3,
+      "skillId": "B09",
+      "note": "",
+      "rangeDiameter": 6.0
+    },
+    {
+      "id": "B10",
+      "name": "血刃·杜槐",
+      "quality": "蓝",
+      "qualityId": "blue",
+      "class": "刺客",
+      "hp1": 40.0,
+      "hp2": 56.0,
+      "atk1": 20.0,
+      "atk2": 28.0,
+      "interval": 0.7,
+      "block": 1,
+      "pacts": [
+        "献祭",
+        "回转"
+      ],
+      "deployCost": 2,
+      "mergeCost": 1,
+      "priceThree": 90,
+      "priceSingle": 30,
+      "sellFull": 15,
+      "sellZero": 3,
+      "skillId": "B10",
+      "note": "",
+      "rangeDiameter": 6.0
+    },
+    {
+      "id": "B11",
+      "name": "燎原·王德",
+      "quality": "蓝",
+      "qualityId": "blue",
+      "class": "战士",
+      "hp1": 90.0,
+      "hp2": 126.0,
+      "atk1": 30.0,
+      "atk2": 42.0,
+      "interval": 1.0,
+      "block": 2,
+      "pacts": [
+        "杀人书"
+      ],
+      "deployCost": 2,
+      "mergeCost": 1,
+      "priceThree": 90,
+      "priceSingle": 30,
+      "sellFull": 15,
+      "sellZero": 3,
+      "skillId": "B11",
+      "note": "",
+      "rangeDiameter": 3.0
+    },
+    {
+      "id": "B12",
+      "name": "摄魂·王德",
+      "quality": "蓝",
+      "qualityId": "blue",
+      "class": "肉盾",
+      "hp1": 120.0,
+      "hp2": 168.0,
+      "atk1": 20.0,
+      "atk2": 28.0,
+      "interval": 1.5,
+      "block": 3,
+      "pacts": [
+        "杀人书",
+        "生命"
+      ],
+      "deployCost": 2,
+      "mergeCost": 1,
+      "priceThree": 90,
+      "priceSingle": 30,
+      "sellFull": 15,
+      "sellZero": 3,
+      "skillId": "B12",
+      "note": "",
+      "rangeDiameter": 1.0
+    },
+    {
+      "id": "B13",
+      "name": "守誓·史际",
+      "quality": "蓝",
+      "qualityId": "blue",
+      "class": "肉盾",
+      "hp1": 130.0,
+      "hp2": 182.0,
+      "atk1": 20.0,
+      "atk2": 28.0,
+      "interval": 1.5,
+      "block": 3,
+      "pacts": [
+        "回合"
+      ],
+      "deployCost": 2,
+      "mergeCost": 1,
+      "priceThree": 90,
+      "priceSingle": 30,
+      "sellFull": 15,
+      "sellZero": 3,
+      "skillId": "B13",
+      "note": "",
+      "rangeDiameter": 1.0
+    },
+    {
+      "id": "B14",
+      "name": "疾锋·王诤",
+      "quality": "蓝",
+      "qualityId": "blue",
+      "class": "刺客",
+      "hp1": 70.0,
+      "hp2": 98.0,
+      "atk1": 35.0,
+      "atk2": 49.0,
+      "interval": 0.7,
+      "block": 1,
+      "pacts": [
+        "回合"
+      ],
+      "deployCost": 2,
+      "mergeCost": 1,
+      "priceThree": 90,
+      "priceSingle": 30,
+      "sellFull": 15,
+      "sellZero": 3,
+      "skillId": "B14",
+      "note": "",
+      "rangeDiameter": 6.0
+    },
+    {
+      "id": "B15",
+      "name": "游商·汤和",
+      "quality": "蓝",
+      "qualityId": "blue",
+      "class": "刺客",
+      "hp1": 50.0,
+      "hp2": 70.0,
+      "atk1": 30.0,
+      "atk2": 42.0,
+      "interval": 0.7,
+      "block": 1,
+      "pacts": [
+        "商店"
+      ],
+      "deployCost": 2,
+      "mergeCost": 1,
+      "priceThree": 90,
+      "priceSingle": 30,
+      "sellFull": 15,
+      "sellZero": 3,
+      "skillId": "B15",
+      "note": "",
+      "rangeDiameter": 3.0
+    },
+    {
+      "id": "B16",
+      "name": "坚垒·王叔臬",
+      "quality": "蓝",
+      "qualityId": "blue",
+      "class": "肉盾",
+      "hp1": 100.0,
+      "hp2": 140.0,
+      "atk1": 20.0,
+      "atk2": 28.0,
+      "interval": 1.5,
+      "block": 3,
+      "pacts": [
+        "商店"
+      ],
+      "deployCost": 2,
+      "mergeCost": 1,
+      "priceThree": 90,
+      "priceSingle": 30,
+      "sellFull": 15,
+      "sellZero": 3,
+      "skillId": "B16",
+      "note": "",
+      "rangeDiameter": 1.0
+    },
+    {
+      "id": "B17",
+      "name": "续命·王名世",
+      "quality": "蓝",
+      "qualityId": "blue",
+      "class": "辅助",
+      "hp1": 60.0,
+      "hp2": 84.0,
+      "atk1": 40.0,
+      "atk2": 56.0,
+      "interval": 2.0,
+      "block": 0,
+      "pacts": [
+        "生命"
+      ],
+      "deployCost": 2,
+      "mergeCost": 1,
+      "priceThree": 90,
+      "priceSingle": 30,
+      "sellFull": 15,
+      "sellZero": 3,
+      "skillId": "B17",
+      "note": "",
+      "rangeDiameter": 3.0
+    },
+    {
+      "id": "B18",
+      "name": "奋武·王沛",
+      "quality": "蓝",
+      "qualityId": "blue",
+      "class": "战士",
+      "hp1": 80.0,
+      "hp2": 112.0,
+      "atk1": 25.0,
+      "atk2": 35.0,
+      "interval": 1.0,
+      "block": 2,
+      "pacts": [
+        "攻击"
+      ],
+      "deployCost": 2,
+      "mergeCost": 1,
+      "priceThree": 90,
+      "priceSingle": 30,
+      "sellFull": 15,
+      "sellZero": 3,
+      "skillId": "B18",
+      "note": "",
+      "rangeDiameter": 6.0
+    },
+    {
+      "id": "B19",
+      "name": "催律·王名世",
+      "quality": "蓝",
+      "qualityId": "blue",
+      "class": "射手",
+      "hp1": 60.0,
+      "hp2": 84.0,
+      "atk1": 25.0,
+      "atk2": 35.0,
+      "interval": 1.5,
+      "block": 0,
+      "pacts": [
+        "回转"
+      ],
+      "deployCost": 2,
+      "mergeCost": 1,
+      "priceThree": 90,
+      "priceSingle": 30,
+      "sellFull": 15,
+      "sellZero": 3,
+      "skillId": "B19",
+      "note": "",
+      "rangeDiameter": 3.0
+    },
+    {
+      "id": "B20",
+      "name": "讯箭·王沛",
+      "quality": "蓝",
+      "qualityId": "blue",
+      "class": "战士",
+      "hp1": 70.0,
+      "hp2": 98.0,
+      "atk1": 20.0,
+      "atk2": 28.0,
+      "interval": 1.5,
+      "block": 2,
+      "pacts": [
+        "攻速"
+      ],
+      "deployCost": 2,
+      "mergeCost": 1,
+      "priceThree": 90,
+      "priceSingle": 30,
+      "sellFull": 15,
+      "sellZero": 3,
+      "skillId": "B20",
+      "note": "",
+      "rangeDiameter": 6.0
+    },
+    {
+      "id": "B21",
+      "name": "借势·汤和",
+      "quality": "蓝",
+      "qualityId": "blue",
+      "class": "射手",
+      "hp1": 50.0,
+      "hp2": 70.0,
+      "atk1": 25.0,
+      "atk2": 35.0,
+      "interval": 2.0,
+      "block": 0,
+      "pacts": [
+        "无"
+      ],
+      "deployCost": 2,
+      "mergeCost": 1,
+      "priceThree": 90,
+      "priceSingle": 30,
+      "sellFull": 15,
+      "sellZero": 3,
+      "skillId": "B21",
+      "note": "只读商店层数，无成员身份",
+      "rangeDiameter": 3.0
+    },
+    {
+      "id": "B22",
+      "name": "追时·史际",
+      "quality": "蓝",
+      "qualityId": "blue",
+      "class": "辅助",
+      "hp1": 60.0,
+      "hp2": 84.0,
+      "atk1": 20.0,
+      "atk2": 28.0,
+      "interval": 1.0,
+      "block": 0,
+      "pacts": [
+        "无"
+      ],
+      "deployCost": 2,
+      "mergeCost": 1,
+      "priceThree": 90,
+      "priceSingle": 30,
+      "sellFull": 15,
+      "sellZero": 3,
+      "skillId": "B22",
+      "note": "只读回合层数，无成员身份",
+      "rangeDiameter": 3.0
+    },
+    {
+      "id": "B23",
+      "name": "搏命·王名世",
+      "quality": "蓝",
+      "qualityId": "blue",
+      "class": "肉盾",
+      "hp1": 100.0,
+      "hp2": 140.0,
+      "atk1": 15.0,
+      "atk2": 21.0,
+      "interval": 1.5,
+      "block": 3,
+      "pacts": [
+        "无"
+      ],
+      "deployCost": 2,
+      "mergeCost": 1,
+      "priceThree": 90,
+      "priceSingle": 30,
+      "sellFull": 15,
+      "sellZero": 3,
+      "skillId": "B23",
+      "note": "只读生命层数，无成员身份",
+      "rangeDiameter": 1.0
+    },
+    {
+      "id": "B24",
+      "name": "并锋·王德",
+      "quality": "白",
+      "qualityId": "white",
+      "class": "射手",
+      "hp1": 30.0,
+      "hp2": 42.0,
+      "atk1": 15.0,
+      "atk2": 21.0,
+      "interval": 1.5,
+      "block": 0,
+      "pacts": [
+        "无"
+      ],
+      "deployCost": 1,
+      "mergeCost": 1,
+      "priceThree": 30,
+      "priceSingle": 10,
+      "sellFull": 5,
+      "sellZero": 1,
+      "skillId": "B24",
+      "note": "首次升星只需两张同名一星",
+      "rangeDiameter": 3.0
+    },
+    {
+      "id": "B25",
+      "name": "固守·史际",
+      "quality": "白",
+      "qualityId": "white",
+      "class": "肉盾",
+      "hp1": 40.0,
+      "hp2": 56.0,
+      "atk1": 10.0,
+      "atk2": 14.0,
+      "interval": 2.0,
+      "block": 3,
+      "pacts": [
+        "无"
+      ],
+      "deployCost": 1,
+      "mergeCost": 1,
+      "priceThree": 30,
+      "priceSingle": 10,
+      "sellFull": 5,
+      "sellZero": 1,
+      "skillId": "B25",
+      "note": "阻挡 +1（常态 4）",
+      "rangeDiameter": 1.0
+    },
+    {
+      "id": "B26",
+      "name": "破阵·王诤",
+      "quality": "白",
+      "qualityId": "white",
+      "class": "射手",
+      "hp1": 25.0,
+      "hp2": 35.0,
+      "atk1": 15.0,
+      "atk2": 21.0,
+      "interval": 1.5,
+      "block": 0,
+      "pacts": [
+        "无"
+      ],
+      "deployCost": 1,
+      "mergeCost": 1,
+      "priceThree": 30,
+      "priceSingle": 10,
+      "sellFull": 5,
+      "sellZero": 1,
+      "skillId": "B26",
+      "note": "对远程增伤",
+      "rangeDiameter": 6.0
+    },
+    {
+      "id": "B27",
+      "name": "鸣钟·王名世",
+      "quality": "白",
+      "qualityId": "white",
+      "class": "战士",
+      "hp1": 35.0,
+      "hp2": 49.0,
+      "atk1": 10.0,
+      "atk2": 14.0,
+      "interval": 1.5,
+      "block": 2,
+      "pacts": [
+        "回转"
+      ],
+      "deployCost": 1,
+      "mergeCost": 1,
+      "priceThree": 30,
+      "priceSingle": 10,
+      "sellFull": 5,
+      "sellZero": 1,
+      "skillId": "B27",
+      "note": "",
+      "rangeDiameter": 3.0
+    },
+    {
+      "id": "B28",
+      "name": "振军·王沛",
+      "quality": "白",
+      "qualityId": "white",
+      "class": "射手",
+      "hp1": 20.0,
+      "hp2": 28.0,
+      "atk1": 15.0,
+      "atk2": 21.0,
+      "interval": 0.7,
+      "block": 0,
+      "pacts": [
+        "攻速"
+      ],
+      "deployCost": 1,
+      "mergeCost": 1,
+      "priceThree": 30,
+      "priceSingle": 10,
+      "sellFull": 5,
+      "sellZero": 1,
+      "skillId": "B28",
+      "note": "",
+      "rangeDiameter": 6.0
+    },
+    {
+      "id": "B29",
+      "name": "照影·杜槐",
+      "quality": "白",
+      "qualityId": "white",
+      "class": "辅助",
+      "hp1": 25.0,
+      "hp2": 35.0,
+      "atk1": 10.0,
+      "atk2": 14.0,
+      "interval": 1.5,
+      "block": 0,
+      "pacts": [
+        "无"
+      ],
+      "deployCost": 1,
+      "mergeCost": 1,
+      "priceThree": 30,
+      "priceSingle": 10,
+      "sellFull": 5,
+      "sellZero": 1,
+      "skillId": "B29",
+      "note": "获得复制，不叠层",
+      "rangeDiameter": 6.0
+    },
+    {
+      "id": "B30",
+      "name": "殉契·杜槐",
+      "quality": "白",
+      "qualityId": "white",
+      "class": "刺客",
+      "hp1": 15.0,
+      "hp2": 21.0,
+      "atk1": 15.0,
+      "atk2": 21.0,
+      "interval": 0.7,
+      "block": 1,
+      "pacts": [
+        "献祭"
+      ],
+      "deployCost": 1,
+      "mergeCost": 1,
+      "priceThree": 30,
+      "priceSingle": 10,
+      "sellFull": 5,
+      "sellZero": 1,
+      "skillId": "B30",
+      "note": "",
+      "rangeDiameter": 6.0
+    },
+    {
+      "id": "B31",
+      "name": "养生·王名世",
+      "quality": "白",
+      "qualityId": "white",
+      "class": "肉盾",
+      "hp1": 35.0,
+      "hp2": 49.0,
+      "atk1": 5.0,
+      "atk2": 7.0,
+      "interval": 2.0,
+      "block": 3,
+      "pacts": [
+        "生命"
+      ],
+      "deployCost": 1,
+      "mergeCost": 1,
+      "priceThree": 30,
+      "priceSingle": 10,
+      "sellFull": 5,
+      "sellZero": 1,
+      "skillId": "B31",
+      "note": "",
+      "rangeDiameter": 1.0
+    },
+    {
+      "id": "B32",
+      "name": "励锋·王沛",
+      "quality": "白",
+      "qualityId": "white",
+      "class": "战士",
+      "hp1": 25.0,
+      "hp2": 35.0,
+      "atk1": 10.0,
+      "atk2": 14.0,
+      "interval": 1.0,
+      "block": 2,
+      "pacts": [
+        "攻击"
+      ],
+      "deployCost": 1,
+      "mergeCost": 1,
+      "priceThree": 30,
+      "priceSingle": 10,
+      "sellFull": 5,
+      "sellZero": 1,
+      "skillId": "B32",
+      "note": "",
+      "rangeDiameter": 6.0
+    }
+  ],
+  "economy": {
+    "params": {
+      "开局金币": 40,
+      "大本营初始生命": 10,
+      "大本营最大生命": 10,
+      "初始牌组张数": 9,
+      "初始手牌张数": 0,
+      "初始道具数": 0,
+      "手牌容量": 10,
+      "初始免费刷新次数": 1,
+      "付费刷新基础费用": 5,
+      "商店人物格数": 6,
+      "商店道具格数": 3,
+      "人物出售满血比例": 0.5,
+      "人物出售最低比例": 0.1,
+      "道具出售比例": 0.5,
+      "二星基础倍率": 1.4,
+      "追加合成倍率": 1.2,
+      "追加合成启用": 0,
+      "漏怪扣血": 1,
+      "战斗逻辑帧率": 30,
+      "单位体积(格)": 0.8,
+      "道具半径(格)": 1.5,
+      "金卡部署占位": 2,
+      "白蓝部署占位": 1,
+      "事件数量": 3,
+      "普通战斗数量": 8,
+      "Boss 战斗数量": 1,
+      "总节点数": 12,
+      "最大同时敌人数": 0
+    },
+    "actionCosts": {
+      "部署白卡": 1,
+      "部署蓝卡": 2,
+      "部署金卡": 3,
+      "合成白卡": 1,
+      "合成蓝卡": 1,
+      "合成金卡": 2,
+      "撤离": 0,
+      "冻结/解冻": 0,
+      "购买": 0,
+      "出售": 0,
+      "商店刷新": 0,
+      "合成后白蓝首次部署": 0,
+      "合成后金卡首次部署": 1,
+      "战斗中使用道具": 1,
+      "汤和在场使用道具": 0
+    },
+    "prices": [
+      {
+        "quality": "白",
+        "qualityId": "white",
+        "buyThree": 30,
+        "singleBase": 10,
+        "sellFull": 5,
+        "sellZero": 1
+      },
+      {
+        "quality": "蓝",
+        "qualityId": "blue",
+        "buyThree": 90,
+        "singleBase": 30,
+        "sellFull": 15,
+        "sellZero": 3
+      },
+      {
+        "quality": "金",
+        "qualityId": "gold",
+        "buyThree": 210,
+        "singleBase": 80,
+        "sellFull": 40,
+        "sellZero": 8
+      }
+    ],
+    "qualityWeights": [
+      {
+        "afterWins": "未胜利",
+        "white": 90,
+        "blue": 10,
+        "gold": 0,
+        "total": 100
+      },
+      {
+        "afterWins": "第 1 场胜利后",
+        "white": 70,
+        "blue": 30,
+        "gold": 0,
+        "total": 100
+      },
+      {
+        "afterWins": "第 2 场胜利后",
+        "white": 60,
+        "blue": 40,
+        "gold": 0,
+        "total": 100
+      },
+      {
+        "afterWins": "第 3 场胜利后",
+        "white": 50,
+        "blue": 50,
+        "gold": 0,
+        "total": 100
+      },
+      {
+        "afterWins": "第 4 场胜利后",
+        "white": 32,
+        "blue": 60,
+        "gold": 8,
+        "total": 100
+      },
+      {
+        "afterWins": "第 5 场胜利后",
+        "white": 30,
+        "blue": 55,
+        "gold": 15,
+        "total": 100
+      },
+      {
+        "afterWins": "第 6 场胜利后",
+        "white": 27,
+        "blue": 50,
+        "gold": 23,
+        "total": 100
+      },
+      {
+        "afterWins": "第 7 场胜利后",
+        "white": 23,
+        "blue": 45,
+        "gold": 32,
+        "total": 100
+      },
+      {
+        "afterWins": "第 8 场胜利后",
+        "white": 18,
+        "blue": 40,
+        "gold": 42,
+        "total": 100
+      }
+    ],
+    "rewards": {
+      "胜利基础金币": 60,
+      "大本营无伤奖励": 30,
+      "友方塔无伤奖励": 30,
+      "奖励基数上限": 90,
+      "失败金币": 0,
+      "金币增益乘区": "加算",
+      "品质权重每场普通战斗胜利后更新；第 2 场的两轮三选一共用第 2 档。 补牌/过牌不从品质权重抽，只从自己的牌组抽。": null
+    }
+  },
+  "pacts": [
+    {
+      "id": "A01",
+      "name": "献祭",
+      "type": "大",
+      "teamPerStack": "攻击 +1%、最大生命 +1%",
+      "memberExtra": "成员收益 L%×(1+N×1%)",
+      "source": "杜槐开战剔除、血刃/殉契被摧毁、事件 G",
+      "cap": 0,
+      "note": "L=品质层数，N=剔除数"
+    },
+    {
+      "id": "A02",
+      "name": "杀人书",
+      "type": "大",
+      "teamPerStack": "攻击 +1%、攻速 +1%",
+      "memberExtra": "成员额外 +1%",
+      "source": "王德/燎原/摄魂击杀",
+      "cap": 0,
+      "note": ""
+    },
+    {
+      "id": "A03",
+      "name": "回合",
+      "type": "大",
+      "teamPerStack": "每 5 层准备开始给其他已开启盟约 +1",
+      "memberExtra": "每 20 层成员加层额外 +1",
+      "source": "守誓/疾锋/王诤、事件 G",
+      "cap": 0,
+      "note": "全局加层只做一次"
+    },
+    {
+      "id": "A04",
+      "name": "商店",
+      "type": "大",
+      "teamPerStack": "每层战后金币 +1%",
+      "memberExtra": "成员售价 +5%",
+      "source": "汤和/游商/坚垒/王叔臬的商店消费",
+      "cap": 0,
+      "note": ""
+    },
+    {
+      "id": "A05",
+      "name": "攻击",
+      "type": "小",
+      "teamPerStack": "攻击 +0.5%",
+      "memberExtra": "—",
+      "source": "奋武准备开始、励锋开技能、王沛死亡",
+      "cap": 0,
+      "note": ""
+    },
+    {
+      "id": "A06",
+      "name": "攻速",
+      "type": "小",
+      "teamPerStack": "攻速 +1%",
+      "memberExtra": "—",
+      "source": "讯箭出售、振军战后、王沛死亡",
+      "cap": 0,
+      "note": ""
+    },
+    {
+      "id": "A07",
+      "name": "回转",
+      "type": "小",
+      "teamPerStack": "回转 +1%",
+      "memberExtra": "—",
+      "source": "催律开技能、鸣钟开战、王叔臬消费",
+      "cap": 0,
+      "note": ""
+    },
+    {
+      "id": "A08",
+      "name": "生命",
+      "type": "小",
+      "teamPerStack": "最大生命 +1%",
+      "memberExtra": "—",
+      "source": "续命准备开始、养生出售、摄魂击杀",
+      "cap": 0,
+      "note": ""
+    }
+  ],
+  "events": [
+    {
+      "id": "EV_A",
+      "name": "掉血赚钱",
+      "condition": "进入事件",
+      "cost": "大本营生命 -2",
+      "gain": "金币 +80",
+      "amount": "—",
+      "repeatable": "否",
+      "note": "支付后归零立即失败"
+    },
+    {
+      "id": "EV_B",
+      "name": "花钱拿卡",
+      "condition": "进入事件",
+      "cost": "金币 -60",
+      "gain": "3 候选选 1，给 3 张",
+      "amount": "3 张",
+      "repeatable": "否",
+      "note": "候选按当前品质权重"
+    },
+    {
+      "id": "EV_C",
+      "name": "吊桥",
+      "condition": "进入事件",
+      "cost": "每次重随机生命 -1",
+      "gain": "剔除 1 张或重随机",
+      "amount": "1 张",
+      "repeatable": "是（重随机）",
+      "note": "可反复支付"
+    },
+    {
+      "id": "EV_D",
+      "name": "掉血复制",
+      "condition": "进入事件",
+      "cost": "大本营生命 -2",
+      "gain": "复制 3 张",
+      "amount": "3 张",
+      "repeatable": "否",
+      "note": ""
+    },
+    {
+      "id": "EV_E",
+      "name": "花钱拿道具",
+      "condition": "进入事件",
+      "cost": "金币 -15",
+      "gain": "3 候选选 1，得 1 份",
+      "amount": "1 份",
+      "repeatable": "否",
+      "note": ""
+    },
+    {
+      "id": "EV_F",
+      "name": "烧卡回血",
+      "condition": "进入事件",
+      "cost": "3 张同名一星或 1 张二星",
+      "gain": "大本营 +3",
+      "amount": "3",
+      "repeatable": "否",
+      "note": "最多回到 10"
+    },
+    {
+      "id": "EV_G",
+      "name": "烧卡提盟约",
+      "condition": "进入事件",
+      "cost": "同 F 材料，且材料有盟约",
+      "gain": "所属每盟约 +5/10/15",
+      "amount": "5/10/15",
+      "repeatable": "否",
+      "note": "白/蓝/金"
+    },
+    {
+      "id": "EV_H",
+      "name": "指定抽牌",
+      "condition": "进入事件",
+      "cost": "无",
+      "gain": "下次抽牌优先指定 1 张",
+      "amount": "1 张",
+      "repeatable": "否",
+      "note": "不增加补牌目标"
+    }
+  ],
+  "items": [
+    {
+      "id": "ITEM_HEAL",
+      "name": "治疗药水",
+      "price": 15,
+      "sell": 8,
+      "duration": 7.0,
+      "radius": 1.5,
+      "target": "友方区域",
+      "effect": "每秒 10，第 1-7 秒共 7 次",
+      "note": "全程最多 70"
+    },
+    {
+      "id": "ITEM_STRENGTH",
+      "name": "力量药水",
+      "price": 25,
+      "sell": 13,
+      "duration": 15.0,
+      "radius": 1.5,
+      "target": "友方区域",
+      "effect": "攻击 +50%",
+      "note": "加攻乘区"
+    },
+    {
+      "id": "ITEM_RAGE",
+      "name": "狂暴药水",
+      "price": 25,
+      "sell": 13,
+      "duration": 15.0,
+      "radius": 1.5,
+      "target": "友方区域",
+      "effect": "攻速 +40%",
+      "note": "间隔 ÷1.4"
+    },
+    {
+      "id": "ITEM_SLOW",
+      "name": "减速药水",
+      "price": 20,
+      "sell": 10,
+      "duration": 15.0,
+      "radius": 1.5,
+      "target": "敌方区域",
+      "effect": "移速 -50%、攻速 -40%",
+      "note": ""
+    },
+    {
+      "id": "ITEM_CHERRY",
+      "name": "樱桃炸弹",
+      "price": 40,
+      "sell": 20,
+      "duration": 0.0,
+      "radius": 1.5,
+      "target": "敌方区域",
+      "effect": "300 固定伤害 + 1 格击退",
+      "note": "固定伤害不乘攻击"
+    },
+    {
+      "id": "ITEM_TIMESTOP",
+      "name": "时停药水",
+      "price": 35,
+      "sell": 18,
+      "duration": 10.0,
+      "radius": 1.5,
+      "target": "敌方区域",
+      "effect": "时停 10 秒，受到伤害 0",
+      "note": "刷新不叠加"
+    }
+  ],
+  "_skillTuning": {
+    "B11": {
+      "abilities/0/actions/0/amount": 2,
+      "mergeRequired": 3,
+      "skill/charges": 2,
+      "skill/multiplier": 2.2,
+      "skill/periodicOnHit/duration": 3,
+      "skill/periodicOnHit/interval": 0.5,
+      "skill/periodicOnHit/multiplier": 0.2,
+      "skill/rangeOverride": 0,
+      "skill/required": 4,
+      "skill/splash/multiplier": 0.7,
+      "skill/splash/radius": 1.5
+    },
+    "B25": {
+      "skill/rangeOverride": 1,
+      "mergeRequired": 3,
+      "skill/charges": 2,
+      "skill/healRange": 2.5,
+      "skill/healRatio": 0.5,
+      "skill/required": 10
+    },
+    "B01": {
+      "mergeRequired": 3,
+      "abilities/0/actions/0/layers/blue": 3,
+      "abilities/0/actions/0/layers/gold": 5,
+      "abilities/0/actions/0/layers/white": 2,
+      "abilities/0/actions/0/mergedMultiplier": 3,
+      "abilities/1/actions/0/rule/demon/blastRadius": 1.5,
+      "abilities/1/actions/0/rule/demon/hitLimit": 10,
+      "abilities/1/actions/0/rule/demon/selfBlastMultiplier": 3,
+      "abilities/1/actions/0/rule/demon/spawnMultiplier": 1.5,
+      "abilities/1/actions/0/rule/demon/spawnStun": 2,
+      "skill/duration": 20,
+      "skill/rangeOverride": 3.0,
+      "skill/required": 20,
+      "skill/soulTowerAttackByStar/1": 0.5,
+      "skill/soulTowerAttackByStar/2": 0.7,
+      "skill/soulTowerSpeedByStar/1": 0.175,
+      "skill/soulTowerSpeedByStar/2": 0.225
+    },
+    "B02": {
+      "mergeRequired": 3,
+      "abilities/0/actions/0/amount": 2,
+      "skill/damageBonus": 0.8,
+      "skill/duration": 10,
+      "skill/rangeOverride": 0,
+      "skill/required": 22,
+      "skill/speedBonus": 0.3,
+      "skill/targets": 2,
+      "skill/watchtowers/count": 2,
+      "skill/watchtowers/tower/atk": 10,
+      "skill/watchtowers/tower/block": 0,
+      "skill/watchtowers/tower/hp": 200,
+      "skill/watchtowers/tower/interval": 1.2,
+      "skill/watchtowers/tower/range": 1.5,
+      "skill/watchtowers/tower/targetPriority": 1,
+      "skill/watchtowers/zone/blastMultiplier": 2,
+      "skill/watchtowers/zone/blastStun": 0.1,
+      "skill/watchtowers/zone/duration": 1,
+      "skill/watchtowers/zone/moveSlow": 0.15,
+      "skill/watchtowers/zone/radius": 0.75
+    },
+    "B03": {
+      "mergeRequired": 3,
+      "abilities/0/actions/0/amount": 10,
+      "skill/damageGuard/allyHpBelow": 0.5,
+      "skill/damageGuard/healPerRedirectedDamage": 1,
+      "skill/damageGuard/maxAttackTargetMultiplier": 0.5,
+      "skill/damageGuard/maxHpTargetMultiplier": 2,
+      "skill/duration": 10,
+      "skill/healthBonus": 1,
+      "skill/rangeOverride": 0,
+      "skill/required": 20
+    },
+    "B04": {
+      "mergeRequired": 3,
+      "skill/attackBlockedMultiplier": 2,
+      "skill/blockBonus": 1,
+      "skill/duration": 30,
+      "skill/rangeOverride": 0,
+      "skill/required": 30,
+      "skill/shopGoldPerStack": 20
+    },
+    "B05": {
+      "mergeRequired": 3,
+      "abilities/0/actions/0/count": 2,
+      "abilities/0/actions/0/deploymentOverride/block": 1,
+      "abilities/0/actions/0/priceOverride": 0,
+      "abilities/1/actions/0/hpRatio": 0.1,
+      "abilities/1/actions/0/targetPriority": 1,
+      "abilities/1/actions/0/threshold": 20,
+      "abilities/2/actions/0/amount": 5,
+      "abilities/2/actions/1/amount": 5,
+      "skill/attackBonus": 0.7,
+      "skill/rangeOverride": 0,
+      "skill/required": 3
+    },
+    "B06": {
+      "mergeRequired": 3,
+      "skill/allyStrikeStun": 0.5,
+      "skill/duration": 10,
+      "skill/onHit/0/duration": 1.5,
+      "skill/onHit/0/value": 0.5,
+      "skill/onHit/1/duration": 1.5,
+      "skill/onHit/1/value": 0.3,
+      "skill/pactBonuses/attackSpeed/every": 2,
+      "skill/pactBonuses/attackSpeed/perStack": 0.01,
+      "skill/pactBonuses/damage/every": 2,
+      "skill/pactBonuses/damage/perStack": 0.01,
+      "skill/rangeOverride": 1.5,
+      "skill/required": 20,
+      "skill/targets": 5
+    },
+    "B07": {
+      "mergeRequired": 3,
+      "abilities/0/actions/0/amount": 10,
+      "skill/duration": 15,
+      "skill/rangeOverride": 3.0,
+      "skill/required": 30,
+      "skill/speedAura/attackReduction": 0.05,
+      "skill/speedAura/interval": 1,
+      "skill/speedAura/moveRecovery": 0.1,
+      "skill/speedAura/moveReduction": 0.15,
+      "skill/speedAura/moveThreshold": 0.2,
+      "skill/speedAura/teamMaxHpDamageRatio": 0.8
+    },
+    "B08": {
+      "mergeRequired": 3,
+      "abilities/0/actions/0/goldPerStack": 20,
+      "abilities/1/actions/0/baseMultiplier": 0.5,
+      "abilities/1/actions/0/energyPerCast": 1,
+      "abilities/1/actions/0/multiplierPerCast": 0.3,
+      "abilities/1/actions/0/teamAttackPerCast": 0.01,
+      "skill/rangeOverride": 0,
+      "skill/required": 10
+    },
+    "B09": {
+      "mergeRequired": 3,
+      "abilities/0/actions/0/layers/blue": 5,
+      "abilities/0/actions/0/layers/gold": 10,
+      "abilities/0/actions/0/layers/white": 3,
+      "battlePassive/lethalProtection/otherCopyScale": 0.5,
+      "battlePassive/lethalProtection/priceOverride": -1,
+      "battlePassive/lethalProtection/selfCopyScale": 1.1
+    },
+    "B10": {
+      "mergeRequired": 3,
+      "abilities/0/actions/0/amount": 5,
+      "abilities/0/actions/1/amount": 5,
+      "abilities/0/actions/2/priceOverride": 0,
+      "skill/baseAttackBonus": 0.5,
+      "skill/duration": 10,
+      "skill/rangeOverride": 0,
+      "skill/required": 20,
+      "skill/selfDamageInterval": 1,
+      "skill/selfDamageRatio": 0.025,
+      "skill/speedBonus": 0.3,
+      "skill/targetsByStar/1": 2,
+      "skill/targetsByStar/2": 4
+    },
+    "B12": {
+      "mergeRequired": 3,
+      "abilities/0/actions/0/amount": 20,
+      "abilities/1/actions/0/amount": 2,
+      "abilities/1/actions/1/amount": 2,
+      "skill/duration": 8,
+      "skill/rangeOverride": 0,
+      "skill/required": 30
+    },
+    "B13": {
+      "mergeRequired": 3,
+      "abilities/0/actions/0/amount": 10,
+      "skill/damageReduction": 0.3,
+      "skill/duration": 12,
+      "skill/rangeOverride": 0,
+      "skill/reflectRatio": 0.3,
+      "skill/regenRatio": 0.02,
+      "skill/required": 20
+    },
+    "B14": {
+      "mergeRequired": 3,
+      "abilities/0/actions/0/amount": 5,
+      "abilities/0/actions/0/nextDrawBonus": 2,
+      "skill/attackBonus": 0.5,
+      "skill/duration": 15,
+      "skill/rangeOverride": 3.0,
+      "skill/required": 30,
+      "skill/speedBonus": 0.7,
+      "skill/targets": 2
+    },
+    "B15": {
+      "mergeRequired": 3,
+      "abilities/0/actions/0/amount": 5,
+      "abilities/0/actions/1/amount": 2,
+      "abilities/0/actions/2/amount": 1
+    },
+    "B16": {
+      "mergeRequired": 3,
+      "battlePassive/blockOnLink": 1
+    },
+    "B17": {
+      "mergeRequired": 3,
+      "abilities/0/actions/0/amount": 10,
+      "abilities/1/actions/0/count": 1,
+      "skill/healRatio": 0.1,
+      "skill/healUses": 5,
+      "skill/rangeOverride": 0,
+      "skill/required": 25
+    },
+    "B18": {
+      "mergeRequired": 3,
+      "abilities/0/actions/0/amount": 10,
+      "abilities/1/actions/0/count": 1,
+      "skill/attackBonus": 0.5,
+      "skill/duration": 20,
+      "skill/rangeOverride": 0,
+      "skill/regenRatio": 0.04,
+      "skill/required": 20
+    },
+    "B19": {
+      "mergeRequired": 3,
+      "abilities/0/actions/0/amount": 5,
+      "abilities/1/actions/0/count": 1,
+      "skill/multiplier": 2,
+      "skill/onHit/0/duration": 2,
+      "skill/onHit/0/value": 0.3,
+      "skill/rangeOverride": 0,
+      "skill/required": 4
+    },
+    "B20": {
+      "mergeRequired": 3,
+      "abilities/0/actions/0/amount": 10,
+      "abilities/0/actions/1/count": 1,
+      "skill/attackBonus": 0.5,
+      "skill/duration": 30,
+      "skill/healthBonus": 1,
+      "skill/rangeOverride": 0,
+      "skill/required": 30
+    },
+    "B21": {
+      "mergeRequired": 3,
+      "skill/multiplier": 2,
+      "skill/pactBonuses/attack/perStack": 0.01,
+      "skill/rangeOverride": 0,
+      "skill/required": 5,
+      "skill/targets": 2
+    },
+    "B22": {
+      "mergeRequired": 3,
+      "skill/chargedSkill/attackBonus": 0.3,
+      "skill/chargedSkill/onHit/0/duration": 1,
+      "skill/charges": 2,
+      "skill/duration": 20,
+      "skill/onHit/0/duration": 1,
+      "skill/onHit/0/value": 0.3,
+      "skill/pactBonuses/recharge/perStack": 0.01,
+      "skill/rangeOverride": 0,
+      "skill/required": 30
+    },
+    "B23": {
+      "mergeRequired": 3,
+      "skill/blockBonus": 1,
+      "skill/duration": 30,
+      "skill/pactBonuses/critChance/perStack": 0.01,
+      "skill/rangeOverride": 0,
+      "skill/reflectRatio": 2,
+      "skill/required": 35
+    },
+    "B24": {
+      "mergeRequired": 2,
+      "skill/duration": 20,
+      "skill/rangeOverride": 0,
+      "skill/required": 30
+    },
+    "B26": {
+      "mergeRequired": 3,
+      "skill/attackBonus": 0.5,
+      "skill/duration": 20,
+      "skill/rangedDamageBonus": 0.3,
+      "skill/rangeOverride": 0,
+      "skill/required": 30
+    },
+    "B27": {
+      "mergeRequired": 3,
+      "abilities/0/actions/0/amount": 3,
+      "skill/multiplier": 1.5,
+      "skill/rangeOverride": 0,
+      "skill/required": 8,
+      "skill/selfHealRatio": 0.1
+    },
+    "B28": {
+      "mergeRequired": 3,
+      "abilities/0/actions/0/amount": 3,
+      "skill/multiplier": 1.5,
+      "skill/rangeOverride": 0,
+      "skill/required": 5,
+      "skill/targets": 2
+    },
+    "B29": {
+      "mergeRequired": 3,
+      "abilities/0/actions/0/count": 1,
+      "abilities/0/actions/0/priceOverride": 1,
+      "skill/duration": 15,
+      "skill/healRatio": 0.5,
+      "skill/rangeOverride": 0,
+      "skill/required": 20
+    },
+    "B30": {
+      "mergeRequired": 3,
+      "abilities/0/actions/0/amount": 5,
+      "skill/multiplier": 2,
+      "skill/rangeOverride": 0,
+      "skill/required": 5,
+      "skill/selfDamagePct": 0.1
+    },
+    "B31": {
+      "mergeRequired": 3,
+      "abilities/0/actions/0/amount": 5,
+      "skill/attackBonus": 0.5,
+      "skill/duration": 30,
+      "skill/rangeOverride": 0,
+      "skill/speedBonus": 1
+    },
+    "B32": {
+      "mergeRequired": 3,
+      "abilities/0/actions/0/amount": 1,
+      "skill/multiplier": 1.5,
+      "skill/onHit/0/duration": 2,
+      "skill/rangeOverride": 0,
+      "skill/required": 5
+    }
+  },
+  "_pactTuning": {
+    "A02": {
+      "teamAttackPct": 1.0
+    },
+    "A05": {
+      "teamAttackPct": 0.5
+    }
+  }
+}

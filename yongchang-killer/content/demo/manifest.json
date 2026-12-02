@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "name": "demo",
+  "note": "Demo 内容范围。扩大范围时只改这里的 ID 列表，不改代码。",
+  "cards": [
+    "B06", "B14", "B17", "B18", "B19", "B20", "B24",
+    "B25", "B26", "B28", "B29", "B30", "B32"
+  ],
+  "enemies": ["WARRIOR", "ARCHER", "TANK", "ASSASSIN", "SUPPORT"],
+  "bosses": ["BOSS_A"],
+  "pacts": ["A01", "A02", "A03", "A04", "A05", "A06", "A07", "A08"],
+  "items": ["ITEM_HEAL", "ITEM_STRENGTH", "ITEM_RAGE", "ITEM_SLOW", "ITEM_CHERRY", "ITEM_TIMESTOP"],
+  "events": ["EV_A", "EV_B", "EV_C", "EV_D", "EV_E", "EV_F", "EV_G", "EV_H"],
+  "progression": [
+    {
+      "battle": 1,
+      "nodeType": "普通",
+      "drawTarget": 4,
+      "actionPoints": 8,
+      "deploySlots": 5,
+      "shop": true,
+      "postBattlePicks": 1,
+      "rewards": {"baseGold": 30, "noDamageBase": 10, "noDamageTower": 10}
+    },
+    {
+      "battle": 2,
+      "nodeType": "普通",
+      "drawTarget": 4,
+      "actionPoints": 8,
+      "deploySlots": 5,
+      "shop": true,
+      "postBattlePicks": 2,
+      "rewards": {"baseGold": 30, "noDamageBase": 10, "noDamageTower": 10}
+    },
+    {
+      "battle": 3,
+      "nodeType": "普通",
+      "drawTarget": 5,
+      "actionPoints": 8,
+      "deploySlots": 5,
+      "shop": false,
+      "postBattlePicks": 1,
+      "rewards": {"baseGold": 30, "noDamageBase": 10, "noDamageTower": 10}
+    },
+    {
+      "battle": 4,
+      "nodeType": "Boss",
+      "drawTarget": 6,
+      "actionPoints": 10,
+      "deploySlots": 6,
+      "shop": false,
+      "postBattlePicks": 0,
+      "boss": true,
+      "rewards": {"baseGold": 30, "noDamageBase": 10, "noDamageTower": 10}
+    }
+  ],
+  "runNodes": [
+    {"kind": "battle", "battle": 1},
+    {"kind": "battle", "battle": 2},
+    {"kind": "event", "eventId": "EV_A"},
+    {"kind": "battle", "battle": 3},
+    {"kind": "boss", "battle": 4}
+  ]
+}

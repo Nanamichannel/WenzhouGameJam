@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "title": "血刃与商店双卡试验",
+  "visibleInMenu": false,
+  "additionalCards": ["B01", "B09", "B10", "B15", "B16"],
+  "battles": [
+    {
+      "drawTarget": 4,
+      "actionPoints": 8,
+      "deploySlots": 5,
+      "shop": true,
+      "postBattlePicks": 0,
+      "waves": [
+        {"time": 0, "enemyId": "WARRIOR", "count": 4, "routeId": "R4", "interval": 1.0}
+      ]
+    }
+  ]
+}

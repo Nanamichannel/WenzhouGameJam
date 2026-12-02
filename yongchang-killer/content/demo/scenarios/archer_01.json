@@ -1,0 +1,20 @@
+{
+  "battle": 1,
+  "baseHp": 10,
+  "seed": 983,
+  "allyDefs": {
+    "PRIMARY": {"name": "主目标", "hp": 1000, "atk": 0, "block": 0, "kind": "melee"},
+    "CARDINAL": {"name": "相邻正格", "hp": 1000, "atk": 0, "block": 0, "kind": "melee"},
+    "DIAGONAL": {"name": "相邻斜格", "hp": 1000, "atk": 0, "block": 0, "kind": "melee"},
+    "OUTSIDE": {"name": "外围对照", "hp": 1000, "atk": 0, "block": 0, "kind": "melee"}
+  },
+  "allies": [
+    {"defId": "PRIMARY", "cell": [9, 8]},
+    {"defId": "CARDINAL", "cell": [8, 8]},
+    {"defId": "DIAGONAL", "cell": [8, 7]},
+    {"defId": "OUTSIDE", "cell": [7, 8]}
+  ],
+  "spawns": [
+    {"battle": 1, "time": 0, "enemyId": "ARCHER", "count": 1, "routeId": "R4", "interval": 0, "mutationSlots": [0]}
+  ]
+}

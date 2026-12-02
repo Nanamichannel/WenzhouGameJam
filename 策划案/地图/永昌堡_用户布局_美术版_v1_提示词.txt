@@ -1,0 +1,18 @@
+生成方式：内置 image_gen。
+Use case: sketch-to-render. Create a finished detailed 2D game battlefield environment illustration of Yongchang Fort, a Chinese fortified settlement, by rendering the EXACT terrain layout of reference image 1 in the painterly architectural style of reference image 2. Image 1 is the authoritative layout; image 2 is STYLE ONLY, do not copy its roads or gate positions.
+Camera: nearly top-down orthographic, slight view of vertical masonry faces like reference 2; rectangular 13-column by 11-row playfield, no isometric rotation. Full map visible, landscape aspect about 13:11 with modest perimeter wall border. No UI, grid labels, text, legend, characters or watermark.
+Layout translation: peach cells become unobstructed warm pale stone-paved ground and broad plazas, retaining their exact shapes and widths; green cells become CLEAR EMPTY FLAT elevated stone deployment terraces with low parapets and visible masonry sides, NOT gardens, not roofs, not green paint; white cells become nonplayable tiled-roof houses, walled small gardens and architectural infill. Decoration must never spill into playable ground or high-platform surfaces. Red cells are enemy entry gates or wall breaches, identify them with subtle red banners. Blue cell is the headquarters gate with blue banners. Exactly six red entry cells: top A1 and F1, right M3, and three adjoining right-edge entries M9 M10 M11 (can form three arches of one large breached gate complex). Headquarters E11 on bottom edge LEFT OF CENTER, not at center. Outer walls must not seal these entrances.
+Exact topology, rows top to bottom, columns A through M; X=nonplayable architectural infill, D=stone ground, G=raised flat deployable stone terrace, R=red entry, B=blue headquarters:
+RXXXXRXXXXXXX
+DGXXDDXXXXXXX
+DGXXDGXXDDDDR
+DGGGDGXXDXXXX
+DDDDD GXXDGXXX (remove the space: five D then G then XX then D then G then XXX)
+GGGDDGXXDGXXX
+XXGDDGXXDGXXX
+XXGDDDGGDGGGX
+XXXGDDDDDDDDR
+XXXGDDGGGDDDR
+XXXXBDDDDDDDR
+Preserve the large bottom-right open courtyard, irregular connected high-ground shapes, two northern route entries and eastern route. The schematic image is the ultimate authority if any textual row seems ambiguous.
+Style: rich hand-painted strategy-game environment, warm ochre fort walls, traditional dark grey Chinese roof tiles with curved eaves, timber doors, restrained moss and trees only in nonplayable infill, crisp stone paving and clear traversable silhouette. Even daylight, soft short shadows, high detail but strong terrain readability, similar finish to reference 2. Produce the actual beautiful art map, not a diagram and not a colored grid.

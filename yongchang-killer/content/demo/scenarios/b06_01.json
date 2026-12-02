@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "name": "b06_01",
+  "battle": 1,
+  "baseHp": 10,
+  "seed": 20261125,
+  "statScale": 1.0,
+  "pacts": {"A07": 40, "A08": 20},
+  "allies": [
+    {"cardId": "B06", "cell": [8, 8]},
+    {"cardId": "B24", "cell": [9, 7]},
+    {"cardId": "B25", "cell": [6, 8]}
+  ],
+  "enemyOverrides": {
+    "WARRIOR": {"hp": 350, "atk": 2, "speed": 0.5}
+  },
+  "spawns": [
+    {"battle": 1, "time": 0, "enemyId": "WARRIOR", "count": 3, "routeId": "R4", "interval": 3},
+    {"battle": 1, "time": 4, "enemyId": "WARRIOR", "count": 2, "routeId": "R5", "interval": 4},
+    {"battle": 1, "time": 18, "enemyId": "WARRIOR", "count": 1, "routeId": "R4", "interval": 0}
+  ]
+}

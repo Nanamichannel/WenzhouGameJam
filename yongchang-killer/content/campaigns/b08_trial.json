@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "title": "王叔臬技能试验",
+  "visibleInMenu": false,
+  "additionalCards": ["B08"],
+  "battles": [
+    {
+      "drawTarget": 4, "actionPoints": 8, "deploySlots": 5, "shop": true, "postBattlePicks": 0,
+      "waves": [
+        {"time": 0, "enemyId": "TANK", "count": 5, "routeId": "R4", "interval": 4},
+        {"time": 7, "enemyId": "TANK", "count": 4, "routeId": "R5", "interval": 4}
+      ]
+    }
+  ]
+}

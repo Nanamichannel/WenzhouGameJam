@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "items": {
+    "ITEM_HEAL": {"castCost": 1, "zone": {"side": "ally", "heal": 10, "healInterval": 1}},
+    "ITEM_STRENGTH": {"castCost": 1, "zone": {"side": "ally", "attackBonus": 0.5}},
+    "ITEM_RAGE": {"castCost": 1, "zone": {"side": "ally", "speedBonus": 0.4}},
+    "ITEM_SLOW": {"castCost": 1, "zone": {"side": "enemy", "moveBonus": -0.5, "speedBonus": -0.4}},
+    "ITEM_CHERRY": {"castCost": 1, "impact": {"damage": 300, "knockback": 1}},
+    "ITEM_TIMESTOP": {"castCost": 1, "impact": {"status": "time_stop"}}
+  }
+}

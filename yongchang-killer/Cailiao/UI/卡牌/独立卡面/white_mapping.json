@@ -1,0 +1,81 @@
+{
+  "B27": {
+    "source": "八张白卡.png",
+    "cell": [
+      1,
+      1
+    ],
+    "pacts": [
+      "A07"
+    ]
+  },
+  "B24": {
+    "source": "八张白卡.png",
+    "cell": [
+      2,
+      1
+    ],
+    "pacts": []
+  },
+  "B25": {
+    "source": "八张白卡.png",
+    "cell": [
+      3,
+      1
+    ],
+    "pacts": []
+  },
+  "B28": {
+    "source": "八张白卡.png",
+    "cell": [
+      4,
+      1
+    ],
+    "pacts": [
+      "A06"
+    ]
+  },
+  "B26": {
+    "source": "八张白卡.png",
+    "cell": [
+      1,
+      2
+    ],
+    "pacts": []
+  },
+  "B29": {
+    "source": "八张白卡.png",
+    "cell": [
+      2,
+      2
+    ],
+    "pacts": []
+  },
+  "B31": {
+    "source": "八张白卡.png",
+    "cell": [
+      3,
+      2
+    ],
+    "pacts": [
+      "A08"
+    ]
+  },
+  "B32": {
+    "source": "八张白卡.png",
+    "cell": [
+      4,
+      2
+    ],
+    "pacts": [
+      "A05"
+    ]
+  },
+  "B30": {
+    "source": "一张白卡.png",
+    "cell": null,
+    "pacts": [
+      "A01"
+    ]
+  }
+}

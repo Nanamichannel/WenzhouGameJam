@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "note": "预览缩短 Boss 生命。正式波次和平衡通过长局试玩校准。",
+  "bosses": {
+    "BOSS_A": {
+      "hp": 1200,
+      "atk": 50,
+      "speed": 0.5,
+      "interval": 2.0,
+      "rangeCells": 2.0,
+      "attackKind": "ranged",
+      "block": 0,
+      "skills": [
+        {
+          "id": "aoe",
+          "cooldown": 20.0,
+          "damage": 50.0,
+          "radius": 2.0,
+          "minTargets": 2,
+          "log": "八格范围伤害"
+        },
+        {
+          "id": "smash",
+          "cooldown": 20.0,
+          "damage": 150.0,
+          "target": "blocker",
+          "log": "阻挡重击"
+        }
+      ],
+      "halfThreshold": 0.5,
+      "invuln": 10.0,
+      "afterHalf": {
+        "intervalMultiplier": 0.5,
+        "speedMultiplier": 2.0
+      },
+      "abilities": [],
+      "note": "Demo 血量 1200；技能首次时点按可用即放"
+    },
+    "BOSS_B": {
+      "hp": 1800,
+      "atk": 40,
+      "speed": 0.4,
+      "interval": 3.0,
+      "rangeCells": 3.0,
+      "attackKind": "ranged",
+      "poison": {"damage": 10.0, "duration": 5.0, "interval": 1.0},
+      "skills": [
+        {"id": "weaken", "cooldown": 20.0, "radius": 3.0, "attackDown": 0.5, "duration": 10.0, "log": "范围减攻"}
+      ],
+      "halfThreshold": 0.5,
+      "invuln": 5.0,
+      "afterHalf": {"healPerSecond": 50.0},
+      "abilities": []
+    },
+    "BOSS_C": {
+      "hp": 1320,
+      "atk": 40,
+      "speed": 0.3,
+      "interval": 2.5,
+      "rangeCells": 3.0,
+      "attackKind": "ranged",
+      "skills": [
+        {"id": "summon", "summon": true, "initialDelay": 10.0, "cooldown": 10.0}
+      ],
+      "summonGroups": [
+        [{"enemyId": "WARRIOR", "count": 3}],
+        [{"enemyId": "WARRIOR", "count": 2}, {"enemyId": "TANK", "count": 1}],
+        [{"enemyId": "WARRIOR", "count": 2}, {"enemyId": "ASSASSIN", "count": 1}],
+        [{"enemyId": "WARRIOR", "count": 3}, {"enemyId": "TANK", "count": 1}],
+        [{"enemyId": "WARRIOR", "count": 2}, {"enemyId": "ARCHER", "count": 2}],
+        [{"enemyId": "WARRIOR", "count": 2}, {"enemyId": "ASSASSIN", "count": 2}],
+        [{"enemyId": "TANK", "count": 1}, {"enemyId": "WARRIOR", "count": 2}, {"enemyId": "ARCHER", "count": 2}]
+      ],
+      "atkPerEnemy": 2.0,
+      "healPerEnemy": 5.0,
+      "halfThreshold": 0.5,
+      "invuln": 5.0,
+      "afterHalf": {"summon": true},
+      "abilities": []
+    }
+  }
+}

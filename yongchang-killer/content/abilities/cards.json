@@ -1,0 +1,566 @@
+{
+  "schemaVersion": 1,
+  "note": "人物地形、技能参数与各阶段触发。长局额外人物列在对应关卡配置。",
+  "cards": {
+    "B01": {
+      "description": "开战前选择并剔除牌组中的一张人物卡，叠加献祭。战斗中暂时将其他友方塔换成塔魔，并提升攻击、攻速和目标数。塔魔第10次有效受伤自爆，对应原塔立即满血归位。",
+      "terrain": "high",
+      "range": 3.0,
+      "skill": {
+        "kind": "timed", "energyMode": "natural", "required": 20, "duration": 20, "rangeOverride": 3.0,
+        "soulTowerAttackByStar": {"1": 0.5, "2": 0.7},
+        "soulTowerSpeedByStar": {"1": 0.175, "2": 0.225}
+      },
+      "abilities": [
+        {"id": "B01.before_battle", "trigger": "before_battle", "scope": "hand_or_field", "actions": [
+          {"kind": "request_choice", "target": "card", "prompt": "杜槐 · 选择一张牌组人物卡剔除", "pact": "A01", "layers": {"white": 2, "blue": 3, "gold": 5}, "mergedMultiplier": 3}
+        ]},
+        {"id": "B01.skill_activate", "trigger": "skill_activate", "scope": "field", "actions": [
+          {"kind": "soul_tower_swap", "rule": {
+            "demon": {"hitLimit": 10, "spawnMultiplier": 1.5, "spawnStun": 2.0, "selfBlastMultiplier": 3.0, "blastRadius": 1.5}
+          }}
+        ]}
+      ]
+    },
+    "B02": {
+      "description": "在手牌或场上时，每次敌人死亡叠加杀人书。技能召两座小塔，提高攻速与伤害并近战攻击两人。小塔命中留下减速圆区，主将命中可引爆。",
+      "terrain": "ground",
+      "range": 1.5,
+      "skill": {
+        "kind": "timed", "energyMode": "natural", "required": 22, "duration": 10,
+        "speedBonus": 0.3, "damageBonus": 0.8, "targets": 2, "targetByMaxHp": true,
+        "watchtowers": {
+          "summonRadius": 3.0,
+          "count": 2,
+          "tower": {"defId": "B02_TOWER", "name": "王德小塔", "hp": 200, "atk": 10, "interval": 1.2, "range": 1.5, "block": 0, "kind": "ranged", "targetPriority": 1},
+          "zone": {"radius": 0.75, "duration": 1.0, "moveSlow": 0.15, "blastMultiplier": 2.0, "blastStun": 0.1}
+        }
+      },
+      "abilities": [
+        {"id": "B02.enemy_death", "trigger": "enemy_death", "scope": "hand_or_field", "actions": [{"kind": "add_pact_stacks", "pact": "A02", "amount": 2}]},
+        {"id": "B02.summon", "trigger": "skill_activate", "scope": "field", "actions": [{"kind": "summon_watchtowers"}]}
+      ]
+    },
+    "B03": {
+      "range": 0.5,
+      "description": "技能增加生命上限并回满，替半血以下的友军承伤。结束或阵亡时按承伤反击并治疗。战后为自己与身前相邻人物叠加各自盟约。",
+      "terrain": "ground",
+      "skill": {
+        "kind": "timed", "energyMode": "natural", "required": 20, "duration": 10,
+        "healthBonus": 1.0,
+        "damageGuard": {"allyHpBelow": 0.5, "maxHpTargetMultiplier": 2.0, "maxAttackTargetMultiplier": 0.5, "healPerRedirectedDamage": 1.0}
+      },
+      "abilities": [
+        {"id": "B03.post_battle", "trigger": "post_battle", "scope": "field", "actions": [{"kind": "add_self_and_neighbor_pact_stacks", "direction": "front", "amount": 10}]}
+      ]
+    },
+    "B04": {
+      "description": "商店回合补牌后按金币叠加商店。站场时道具免费施放、免占手牌并自动保留。技能增加阻挡并重击所有阻挡者，一局首次施放还会恢复已用道具。",
+      "terrain": "ground",
+      "range": 1.5,
+      "skill": {
+        "kind": "timed", "energyMode": "natural", "required": 30, "duration": 30,
+        "blockBonus": 1, "attackBlockedMultiplier": 2.0, "holdsItems": true, "shopGoldPerStack": 20
+      },
+      "abilities": [
+        {"id": "B04.restore_items", "trigger": "skill_activate", "scope": "field", "actions": [{"kind": "restore_used_items"}]}
+      ]
+    },
+    "B05": {
+      "description": "部署后其余同名卡为召唤物（10%生命、免费、不占位），开战复制2张，本体加2张可升星。强化普攻＋70%并获印章，满20枚召集，每战1次。任一阵亡清印章，攻击、攻速盟约各＋5。",
+      "terrain": "high",
+      "range": 3.0,
+      "skill": {"kind": "enhanced", "energyMode": "natural", "required": 3, "attackBonus": 0.7},
+      "abilities": [
+        {"id": "B05.battle_start", "trigger": "battle_start", "scope": "field", "actions": [
+          {"kind": "copy_field_card_to_deck", "count": 2, "cannotMerge": true, "priceOverride": 0,
+           "deploymentOverride": {"terrain": "any", "block": 1, "blockAdjacentFromHigh": true}}
+        ]},
+        {"id": "B05.skill_activate", "trigger": "skill_activate", "scope": "field", "actions": [{"kind": "add_seal_and_summon", "threshold": 20, "hpRatio": 0.1, "targetPriority": 1}]},
+        {"id": "B05.destroyed", "trigger": "destroyed", "scope": "field", "actions": [
+          {"kind": "add_pact_stacks", "pact": "A06", "amount": 5},
+          {"kind": "add_pact_stacks", "pact": "A05", "amount": 5},
+          {"kind": "clear_seals"}
+        ]}
+      ]
+    },
+    "B06": {
+      "description": "按生命和回转层数提升伤害、攻速。技能攻击范围内最多五个目标，对敌方施加减速和易伤，对友方赋予下一击眩晕。",
+      "abilities": [],
+      "terrain": "ground",
+      "range": 1.5,
+      "skill": {
+        "kind": "timed", "energyMode": "natural", "required": 20, "duration": 10,
+        "rangeOverride": 1.5, "targets": 5, "allyStrikeStun": 0.5,
+        "onHit": [{"status": "slow", "duration": 1.5, "value": 0.5}, {"status": "vulnerability", "duration": 1.5, "value": 0.3}],
+        "pactBonuses": {
+          "damage": {"pacts": ["A08", "A07"], "every": 2, "perStack": 0.01},
+          "attackSpeed": {"pacts": ["A08", "A07"], "every": 2, "perStack": 0.01}
+        }
+      }
+    },
+    "B07": {
+      "description": "技能停止普攻，逐秒削减范围内敌人移速与攻速。敌人慢于阈值时受到按友军最高生命计算的伤害。战后为自己和身后相邻人物叠加各自盟约。",
+      "terrain": "high",
+      "range": 3.0,
+      "skill": {
+        "kind": "timed", "energyMode": "natural", "required": 30, "duration": 15,
+        "stopAttacking": true, "rangeOverride": 3.0,
+        "speedAura": {"interval": 1.0, "moveReduction": 0.15, "attackReduction": 0.05, "moveThreshold": 0.2, "moveRecovery": 0.1, "teamMaxHpDamageRatio": 0.8}
+      },
+      "abilities": [
+        {"id": "B07.post_battle", "trigger": "post_battle", "scope": "field", "actions": [{"kind": "add_self_and_neighbor_pact_stacks", "direction": "behind", "amount": 10}]}
+      ]
+    },
+    "B08": {
+      "description": "手牌或场上时，每实付20商店金币叠1层回转，余数保留。技能伤害全场敌人，反复施放会提高伤害、全队攻击和下次所需技力。",
+      "terrain": "ground",
+      "range": 1.5,
+      "skill": {"kind": "instant", "energyMode": "natural", "required": 10},
+      "abilities": [
+        {"id": "B08.shop_spend", "trigger": "shop_spend", "scope": "hand_or_field", "actions": [{"kind": "add_pact_per_shop_spend", "goldPerStack": 20, "pact": "A07"}]},
+        {"id": "B08.skill_activate", "trigger": "skill_activate", "scope": "field", "actions": [{"kind": "escalating_strike", "baseMultiplier": 0.5, "multiplierPerCast": 0.3, "teamAttackPerCast": 0.01, "energyPerCast": 1}]}
+      ]
+    },
+    "B09": {
+      "description": "入手时剔除一张牌组人物，按品质为其盟约加层。站场保护即将被敌伤击倒的非召唤友军，原卡回牌组并生成50%属性复制；自救复制继承当前基础属性的110%。",
+      "terrain": "high",
+      "range": 3.0,
+      "battlePassive": {
+        "lethalProtection": {
+          "otherCopyScale": 0.5,
+          "selfCopyScale": 1.1,
+          "cannotMerge": true,
+          "priceOverride": -1
+        }
+      },
+      "abilities": [
+        {"id": "B09.enter_hand", "trigger": "enter_hand", "scope": "hand", "actions": [
+          {"kind": "request_choice", "target": "card", "prompt": "祭契·杜槐 · 选择牌组中的一张人物卡剔除", "useTargetPacts": true, "layers": {"white": 3, "blue": 5, "gold": 10}}
+        ]}
+      ]
+    },
+    "B10": {
+      "deploymentOverride": {"terrain": "high"},
+      "description": "技能每秒自损2.5%最大生命，基础攻击变为150%，攻速＋30%。一星同时攻击2人，二星4人。阵亡叠加献祭和回转，原卡回牌组，另复制一张零价牌回手。",
+      "terrain": "high",
+      "range": 3.0,
+      "skill": {
+        "kind": "timed", "energyMode": "natural", "required": 20, "duration": 10,
+        "baseAttackBonus": 0.5, "speedBonus": 0.3,
+        "targetsByStar": {"1": 2, "2": 4},
+        "selfDamageRatio": 0.025, "selfDamageInterval": 1.0
+      },
+      "abilities": [
+        {"id": "B10.destroyed", "trigger": "destroyed", "scope": "field", "actions": [
+          {"kind": "add_pact_stacks", "pact": "A01", "amount": 5},
+          {"kind": "add_pact_stacks", "pact": "A07", "amount": 5},
+          {"kind": "return_source_to_hand", "priceOverride": 0, "discardDead": false}
+        ]}
+      ]
+    },
+    "B11": {
+      "description": "最多储存两次强化。强化普攻重击主目标并溅射周围敌人，命中附加灼烧。每次归属自己的击杀叠加杀人书。",
+      "terrain": "ground",
+      "range": 1.5,
+      "skill": {
+        "kind": "enhanced", "energyMode": "natural", "required": 4, "charges": 2, "multiplier": 2.2,
+        "splash": {"radius": 1.5, "multiplier": 0.7},
+        "periodicOnHit": {"status": "burn", "duration": 3.0, "interval": 0.5, "multiplier": 0.2}
+      },
+      "abilities": [
+        {"id": "B11.kill", "trigger": "kill", "scope": "field", "actions": [{"kind": "add_pact_stacks", "pact": "A02", "amount": 4}]}
+      ]
+    },
+    "B12": {
+      "range": 0.5,
+      "description": "技能暂停攻击，让已开启的盟约各临时＋20层。期间敌方死亡归为自己的击杀，每次叠加杀人书和生命。结束时撤去本次临时层。",
+      "terrain": "ground",
+      "skill": {"kind": "timed", "energyMode": "natural", "required": 30, "duration": 8, "takesKillCredit": true, "stopAttacking": true},
+      "abilities": [
+        {"id": "B12.temporary_pacts", "trigger": "skill_activate", "scope": "field", "actions": [{"kind": "boost_open_pacts", "amount": 20}]},
+        {"id": "B12.kill", "trigger": "kill", "scope": "field", "actions": [
+          {"kind": "add_pact_stacks", "pact": "A02", "amount": 2},
+          {"kind": "add_pact_stacks", "pact": "A08", "amount": 2}
+        ]}
+      ]
+    },
+    "B13": {
+      "range": 0.5,
+      "description": "在手牌或场上，战后给最高的已开启盟约加层。站场技能每秒回血2%，减伤30%，并向伤害来源反弹所受伤害的30%。",
+      "terrain": "ground",
+      "skill": {"kind": "timed", "energyMode": "natural", "required": 20, "duration": 12, "regenRatio": 0.02, "damageReduction": 0.3, "reflectRatio": 0.3},
+      "abilities": [
+        {"id": "B13.post_battle", "trigger": "post_battle", "scope": "hand_or_field", "actions": [{"kind": "add_to_highest_open_pact", "amount": 10}]}
+      ]
+    },
+    "B14": {
+      "deploymentOverride": {"terrain": "high"},
+      "description": "在手牌或场上，战后叠加回合并提高下场补牌目标。技能攻击＋50%、攻速＋70%，在半径三格内同时攻击两人。",
+      "range": 3.0,
+      "skill": {"kind": "timed", "energyMode": "natural", "required": 30, "duration": 15, "attackBonus": 0.5, "speedBonus": 0.7, "rangeOverride": 3.0, "targets": 2},
+      "abilities": [
+        {
+          "id": "B14.post_battle",
+          "trigger": "post_battle",
+          "scope": "hand_or_field",
+          "actions": [
+            {
+              "kind": "add_pact_stacks",
+              "pact": "A03",
+              "amount": 5,
+              "nextDrawBonus": 2
+            }
+          ]
+        }
+      ],
+      "note": "战后 A03+5、下次补牌+2",
+      "terrain": "high"
+    },
+    "B15": {
+      "description": "入手叠5层商店，下场补牌＋2，免费刷新＋1。出售或阵亡后回手，满手时进入牌组。",
+      "terrain": "ground",
+      "range": 1.5,
+      "abilities": [
+        {"id": "B15.enter_hand", "trigger": "enter_hand", "scope": "hand", "actions": [
+          {"kind": "add_pact_stacks", "pact": "A04", "amount": 5},
+          {"kind": "increase_next_draw", "amount": 2},
+          {"kind": "gain_free_reroll", "amount": 1}
+        ]},
+        {"id": "B15.sell", "trigger": "sell", "scope": "hand", "actions": [
+          {"kind": "return_source_to_hand", "discardDead": true}
+        ]},
+        {"id": "B15.destroyed", "trigger": "destroyed", "scope": "field", "actions": [
+          {"kind": "return_source_to_hand", "discardDead": true}
+        ]}
+      ]
+    },
+    "B16": {
+      "range": 0.5,
+      "description": "每多阻挡一名敌人，临时增加1点阻挡。出售或阵亡按售价叠加商店并复制一张自身回手，阵亡按零血档计价。",
+      "terrain": "ground",
+      "battlePassive": {"blockOnLink": 1},
+      "abilities": [
+        {"id": "B16.sell", "trigger": "sell", "scope": "hand", "actions": [
+          {"kind": "sell_source", "discardDead": true}
+        ]},
+        {"id": "B16.destroyed", "trigger": "destroyed", "scope": "field", "actions": [
+          {"kind": "sell_source", "discardDead": true}
+        ]}
+      ]
+    },
+    "B17": {
+      "description": "准备开始叠加生命，部署时抽一张。技能改为治疗范围内生命最低的受伤友军，最多治疗五次，无伤员时等待。",
+      "range": 1.5,
+      "skill": {
+        "kind": "heal", "energyMode": "natural", "required": 25, "healRatio": 0.1, "healUses": 5
+      },
+      "abilities": [
+        {
+          "id": "B17.round_life",
+          "trigger": "round_start",
+          "scope": "hand_or_field",
+          "actions": [
+            {
+              "kind": "add_pact_stacks",
+              "pact": "A08",
+              "amount": 10
+            }
+          ]
+        },
+        {
+          "id": "B17.deploy_draw",
+          "trigger": "deploy",
+          "scope": "field",
+          "actions": [
+            {
+              "kind": "draw_cards",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "terrain": "ground"
+    },
+    "B18": {
+      "deploymentOverride": {"terrain": "high"},
+      "description": "准备开始叠加攻击，部署时抽一张。承伤恢复技力，技能提高50%攻击，每秒恢复4%最大生命。",
+      "range": 3.0,
+      "skill": {
+        "kind": "timed", "energyMode": "hit", "required": 20, "duration": 20, "attackBonus": 0.5, "regenRatio": 0.04
+      },
+      "abilities": [
+        {
+          "id": "B18.round_atk",
+          "trigger": "round_start",
+          "scope": "hand_or_field",
+          "actions": [
+            {
+              "kind": "add_pact_stacks",
+              "pact": "A05",
+              "amount": 10
+            }
+          ]
+        },
+        {
+          "id": "B18.deploy_draw",
+          "trigger": "deploy",
+          "scope": "field",
+          "actions": [
+            {
+              "kind": "draw_cards",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "terrain": "high"
+    },
+    "B19": {
+      "description": "每次部署抽一张。强化普攻造成200%伤害并减速，发动时叠加回转。",
+      "range": 1.5,
+      "skill": {
+        "kind": "enhanced",
+        "energyMode": "natural",
+        "required": 4,
+        "multiplier": 2.0,
+        "onHit": [
+          {
+            "status": "slow",
+            "duration": 2.0,
+            "value": 0.3
+          }
+        ]
+      },
+      "abilities": [
+        {
+          "id": "B19.activate",
+          "trigger": "skill_activate",
+          "scope": "field",
+          "actions": [
+            {
+              "kind": "add_pact_stacks",
+              "pact": "A07",
+              "amount": 5
+            }
+          ]
+        },
+        {
+          "id": "B19.deploy_draw",
+          "trigger": "deploy",
+          "scope": "field",
+          "actions": [{"kind": "draw_cards", "count": 1}]
+        }
+      ],
+      "terrain": "ground"
+    },
+    "B20": {
+      "deploymentOverride": {"terrain": "high"},
+      "description": "出售叠加攻速并抽一张。技能攻击＋50%、最大生命＋100%，持续30秒。",
+      "range": 3.0,
+      "skill": {"kind": "timed", "energyMode": "natural", "required": 30, "duration": 30, "attackBonus": 0.5, "healthBonus": 1.0},
+      "abilities": [
+        {
+          "id": "B20.sell",
+          "trigger": "sell",
+          "scope": "hand",
+          "actions": [
+            {
+              "kind": "add_pact_stacks",
+              "pact": "A06",
+              "amount": 10
+            },
+            {
+              "kind": "draw_cards",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "note": "出售 A06+10 并抽一张",
+      "terrain": "high"
+    },
+    "B21": {
+      "description": "每层商店使自己攻击＋1%。强化普攻同时攻击两人，各造成200%伤害。",
+      "terrain": "ground",
+      "range": 1.5,
+      "skill": {
+        "kind": "enhanced", "energyMode": "attack", "required": 5, "multiplier": 2.0, "targets": 2,
+        "pactBonuses": {"attack": {"pact": "A04", "perStack": 0.01}}
+      }
+    },
+    "B22": {
+      "description": "每层回合使自己回转＋1%。技能攻击范围内全体并减速；蓄满两段时提高攻击，改为束缚。",
+      "terrain": "ground",
+      "range": 1.5,
+      "skill": {
+        "kind": "area_attack", "energyMode": "natural", "required": 30, "charges": 2, "duration": 20,
+        "requiresTarget": true, "spendEnergy": true,
+        "pactBonuses": {"recharge": {"pact": "A03", "perStack": 0.01}},
+        "onHit": [{"status": "slow", "duration": 1.0, "value": 0.3}],
+        "chargedSkill": {"attackBonus": 0.3, "onHit": [{"status": "root", "duration": 1.0}]}
+      }
+    },
+    "B23": {
+      "range": 0.5,
+      "description": "每层生命提供1%暴击率，暴击伤害翻倍。技能暂停攻击，阻挡＋1，反弹所受伤害的200%，反伤可暴击。",
+      "terrain": "ground",
+      "skill": {
+        "kind": "timed", "energyMode": "natural", "required": 35, "duration": 30,
+        "blockBonus": 1, "stopAttacking": true, "reflectRatio": 2.0,
+        "pactBonuses": {"critChance": {"pact": "A08", "perStack": 0.01}}
+      }
+    },
+    "B24": {
+      "description": "首次升星只需两张同名一星。技能持续20秒，同时攻击射程内的全部敌人。",
+      "mergeRequired": 2,
+      "skill": {"kind": "area_attack", "energyMode": "natural", "required": 30, "duration": 20},
+      "abilities": [],
+      "note": "两张合一；无声明的获得效果",
+      "terrain": "ground",
+      "range": 1.5,
+      "rangeNote": "射手，原串未写射程，Demo 按 3.0 格"
+    },
+    "B25": {
+      "range": 0.5,
+      "description": "常态阻挡＋1。最多储存两次治疗，优先治疗范围内当前生命最低的受伤友军，无伤员时保留充能。",
+      "abilities": [],
+      "blockBonus": 1,
+      "skill": {"kind": "charge_heal", "energyMode": "natural", "required": 10, "charges": 2, "healRange": 2.5, "healRatio": 0.5},
+      "note": "M3：阻挡+1；充能治疗",
+      "terrain": "ground"
+    },
+    "B26": {
+      "description": "对远程敌人增伤30%。技能攻击＋50%，优先攻击范围内的远程敌人。",
+      "abilities": [],
+      "skill": {"kind": "timed", "energyMode": "natural", "required": 30, "duration": 20, "attackBonus": 0.5, "preferRanged": true, "rangedDamageBonus": 0.3},
+      "terrain": "high",
+      "range": 3.0,
+      "rangeNote": "射手，原串未写射程，Demo 按 3.0 格"
+    },
+    "B27": {
+      "description": "在手牌或场上时，开战叠加回转。强化普攻造成150%伤害，随后恢复自身10%最大生命。",
+      "terrain": "ground",
+      "range": 1.5,
+      "skill": {"kind": "enhanced", "energyMode": "natural", "required": 8, "multiplier": 1.5, "selfHealRatio": 0.1},
+      "abilities": [
+        {"id": "B27.battle_start", "trigger": "battle_start", "scope": "hand_or_field", "actions": [{"kind": "add_pact_stacks", "pact": "A07", "amount": 3}]}
+      ]
+    },
+    "B28": {
+      "description": "在手牌或场上，战后叠加攻速。强化普攻同时攻击两人，各造成150%伤害。",
+      "skill": {"kind": "enhanced", "energyMode": "attack", "required": 5, "multiplier": 1.5, "targets": 2},
+      "abilities": [
+        {
+          "id": "B28.post_battle",
+          "trigger": "post_battle",
+          "scope": "hand_or_field",
+          "actions": [
+            {
+              "kind": "add_pact_stacks",
+              "pact": "A06",
+              "amount": 3
+            }
+          ]
+        }
+      ],
+      "note": "手牌或场上战后 A06+3",
+      "terrain": "high",
+      "range": 3.0,
+      "rangeNote": "射手，原串未写射程，Demo 按 3.0 格"
+    },
+    "B29": {
+      "description": "入手复制一张同星级、售价1的自身进牌组。技能持续15秒，改为治疗射程内当前生命最低的受伤友军。",
+      "range": 3.0,
+      "skill": {
+        "kind": "heal", "energyMode": "natural", "required": 20, "duration": 15, "healRatio": 0.5
+      },
+      "abilities": [
+        {
+          "id": "B29.enter_copy",
+          "trigger": "enter_hand",
+          "scope": "hand",
+          "actions": [
+            {
+              "kind": "create_cards",
+              "zone": "deck",
+              "cardId": "self",
+              "count": 1,
+              "priceOverride": 1,
+              "suppressOnInitialDraw": true
+            }
+          ]
+        }
+      ],
+      "terrain": "high"
+    },
+    "B30": {
+      "deploymentOverride": {"terrain": "high"},
+      "description": "阵亡叠加献祭，原卡满血回牌组。强化普攻先自损10%最大生命，再造成200%伤害。",
+      "range": 3.0,
+      "skill": {
+        "kind": "enhanced",
+        "energyMode": "attack",
+        "required": 5,
+        "multiplier": 2.0,
+        "selfDamagePct": 0.1
+      },
+      "abilities": [
+        {
+          "id": "B30.destroyed",
+          "trigger": "destroyed",
+          "scope": "field",
+          "actions": [
+            {
+              "kind": "add_pact_stacks",
+              "pact": "A01",
+              "amount": 5
+            }
+          ]
+        }
+      ],
+      "terrain": "high"
+    },
+    "B31": {
+      "range": 0.5,
+      "description": "出售叠加生命。每次出场首次接敌准备普攻时获得50%攻击、100%攻速，持续30秒。",
+      "terrain": "ground",
+      "skill": {"kind": "first_attack_buff", "duration": 30, "attackBonus": 0.5, "speedBonus": 1.0},
+      "abilities": [
+        {"id": "B31.sell", "trigger": "sell", "scope": "hand", "actions": [{"kind": "add_pact_stacks", "pact": "A08", "amount": 5}]}
+      ]
+    },
+    "B32": {
+      "deploymentOverride": {"terrain": "high"},
+      "description": "强化普攻先叠1层攻击，再造成150%伤害并眩晕目标2秒。",
+      "range": 3.0,
+      "skill": {
+        "kind": "enhanced",
+        "energyMode": "attack",
+        "required": 5,
+        "multiplier": 1.5,
+        "onHit": [
+          {
+            "status": "stun",
+            "duration": 2.0
+          }
+        ]
+      },
+      "abilities": [
+        {
+          "id": "B32.activate",
+          "trigger": "skill_activate",
+          "scope": "field",
+          "actions": [
+            {
+              "kind": "add_pact_stacks",
+              "pact": "A05",
+              "amount": 1
+            }
+          ]
+        }
+      ],
+      "terrain": "high"
+    }
+  }
+}

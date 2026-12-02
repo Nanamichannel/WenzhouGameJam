@@ -1,0 +1,16 @@
+{
+  "battle": 1,
+  "baseHp": 10,
+  "seed": 985,
+  "allyDefs": {
+    "TRAINING_SHIELD": {"name": "训练盾兵", "hp": 1000, "atk": 0, "block": 1, "kind": "melee"}
+  },
+  "allies": [
+    {"defId": "TRAINING_SHIELD", "cell": [10, 8]},
+    {"defId": "TRAINING_SHIELD", "cell": [10, 10]}
+  ],
+  "spawns": [
+    {"battle": 1, "time": 0, "enemyId": "WARRIOR", "count": 1, "routeId": "R4", "interval": 0, "mutationSlots": []},
+    {"battle": 1, "time": 0, "enemyId": "WARRIOR", "count": 1, "routeId": "R6", "interval": 0, "mutationSlots": [0]}
+  ]
+}

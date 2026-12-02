@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "title": "永昌堡守城",
+  "roster": {
+    "cards": ["B01", "B02", "B03", "B04", "B05", "B06", "B07", "B08", "B09", "B10", "B11", "B12", "B13", "B14", "B15", "B16", "B17", "B18", "B19", "B20", "B21", "B22", "B23", "B24", "B25", "B26", "B27", "B28", "B29", "B30", "B31", "B32"],
+    "enemies": ["WARRIOR", "ARCHER", "ASSASSIN", "TANK", "SUPPORT"],
+    "bosses": ["BOSS_A", "BOSS_B", "BOSS_C"]
+  },
+  "run": {"statScale": 1.0, "startGold": 40, "baseHp": 10, "handCapacity": 10, "additionalMergeEnabled": false},
+  "spawnTable": "res://content/generated/formal_spawns.json",
+  "mapTable": "res://content/generated/formal_map.json",
+  "events": {"count": 3},
+  "rewards": {"baseGold": 30, "noDamageBase": 10, "noDamageTower": 10},
+  "battles": [
+    {
+      "drawTarget": 4, "actionPoints": 8, "deploySlots": 5, "shop": false, "postBattlePicks": 1,
+      "mutationRate": 5
+    },
+    {
+      "drawTarget": 4, "actionPoints": 8, "deploySlots": 5, "shop": false, "postBattlePicks": 2,
+      "mutationRate": 6
+    },
+    {
+      "drawTarget": 4, "actionPoints": 8, "deploySlots": 5, "shop": true, "postBattlePicks": 1,
+      "mutationRate": 7
+    },
+    {
+      "drawTarget": 5, "actionPoints": 8, "deploySlots": 5, "shop": false, "postBattlePicks": 1,
+      "mutationRate": 8
+    },
+    {
+      "drawTarget": 5, "actionPoints": 10, "deploySlots": 5, "shop": true, "postBattlePicks": 1,
+      "mutationRate": 9
+    },
+    {
+      "drawTarget": 6, "actionPoints": 10, "deploySlots": 5, "shop": false, "postBattlePicks": 1,
+      "mutationRate": 10
+    },
+    {
+      "drawTarget": 7, "actionPoints": 10, "deploySlots": 6, "shop": true, "postBattlePicks": 1,
+      "mutationRate": 12
+    },
+    {
+      "drawTarget": 7, "actionPoints": 10, "deploySlots": 6, "shop": false, "postBattlePicks": 1,
+      "mutationRate": 15
+    },
+    {
+      "drawTarget": 7, "actionPoints": 10, "deploySlots": 6, "shop": false, "postBattlePicks": 0, "boss": true,
+      "mutationRate": 10,
+      "waves": [
+        {"time": 0, "enemyPool": ["BOSS_A", "BOSS_B", "BOSS_C"], "count": 1, "routeId": "R3", "interval": 0},
+        {"time": 6, "enemyId": "WARRIOR", "count": 2, "routeId": "R4", "interval": 1.5},
+        {"time": 16, "enemyId": "ARCHER", "count": 2, "routeId": "R5", "interval": 1},
+        {"time": 26, "enemyId": "TANK", "count": 1, "routeId": "R4", "interval": 0}
+      ]
+    }
+  ]
+}

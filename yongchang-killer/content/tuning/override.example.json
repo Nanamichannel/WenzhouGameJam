@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "note": "复制为 override.json 后使用。override.json 不进版本库。",
+  "overrides": {
+    "run": {
+      "startGold": 40
+    }
+  }
+}

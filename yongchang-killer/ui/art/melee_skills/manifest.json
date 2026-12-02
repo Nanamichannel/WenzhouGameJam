@@ -1,0 +1,274 @@
+{
+  "slash_01": {
+    "atlas": "res://ui/art/melee_skills/slash_01.png",
+    "frames": 50,
+    "fps": 60,
+    "impact": 0.25,
+    "duration": 0.8333333333333334,
+    "sourceSeconds": [
+      0.05,
+      0.8666666666666667
+    ],
+    "crop": [
+      181,
+      46,
+      463,
+      319
+    ]
+  },
+  "slash_02": {
+    "atlas": "res://ui/art/melee_skills/slash_02.png",
+    "frames": 52,
+    "fps": 60,
+    "impact": 0.25,
+    "duration": 0.8666666666666667,
+    "sourceSeconds": [
+      2.4166666666666665,
+      3.2666666666666666
+    ],
+    "crop": [
+      179,
+      49,
+      460,
+      318
+    ]
+  },
+  "slash_03": {
+    "atlas": "res://ui/art/melee_skills/slash_03.png",
+    "frames": 52,
+    "fps": 60,
+    "impact": 0.1,
+    "duration": 0.8666666666666667,
+    "sourceSeconds": [
+      5.016666666666667,
+      5.866666666666666
+    ],
+    "crop": [
+      175,
+      65,
+      474,
+      297
+    ]
+  },
+  "slash_04": {
+    "atlas": "res://ui/art/melee_skills/slash_04.png",
+    "frames": 54,
+    "fps": 60,
+    "impact": 0.1,
+    "duration": 0.9,
+    "sourceSeconds": [
+      7.833333333333333,
+      8.716666666666667
+    ],
+    "crop": [
+      174,
+      95,
+      472,
+      263
+    ]
+  },
+  "slash_05": {
+    "atlas": "res://ui/art/melee_skills/slash_05.png",
+    "frames": 54,
+    "fps": 60,
+    "impact": 0.1,
+    "duration": 0.9,
+    "sourceSeconds": [
+      9.966666666666667,
+      10.85
+    ],
+    "crop": [
+      172,
+      94,
+      474,
+      267
+    ]
+  },
+  "slash_06": {
+    "atlas": "res://ui/art/melee_skills/slash_06.png",
+    "frames": 43,
+    "fps": 60,
+    "impact": 0.16666666666666666,
+    "duration": 0.7166666666666667,
+    "sourceSeconds": [
+      11.783333333333333,
+      12.483333333333333
+    ],
+    "crop": [
+      161,
+      81,
+      478,
+      274
+    ]
+  },
+  "slash_07": {
+    "atlas": "res://ui/art/melee_skills/slash_07.png",
+    "frames": 43,
+    "fps": 60,
+    "impact": 0.16666666666666666,
+    "duration": 0.7166666666666667,
+    "sourceSeconds": [
+      13.633333333333333,
+      14.333333333333334
+    ],
+    "crop": [
+      161,
+      81,
+      479,
+      279
+    ]
+  },
+  "slash_08": {
+    "atlas": "res://ui/art/melee_skills/slash_08.png",
+    "frames": 54,
+    "fps": 60,
+    "impact": 0.3,
+    "duration": 0.9,
+    "sourceSeconds": [
+      15.45,
+      16.333333333333332
+    ],
+    "crop": [
+      182,
+      27,
+      464,
+      325
+    ]
+  },
+  "slash_09": {
+    "atlas": "res://ui/art/melee_skills/slash_09.png",
+    "frames": 53,
+    "fps": 60,
+    "impact": 0.3,
+    "duration": 0.8833333333333333,
+    "sourceSeconds": [
+      17.333333333333332,
+      18.2
+    ],
+    "crop": [
+      177,
+      27,
+      464,
+      334
+    ]
+  },
+  "slash_10": {
+    "atlas": "res://ui/art/melee_skills/slash_10.png",
+    "frames": 52,
+    "fps": 60,
+    "impact": 0.25,
+    "duration": 0.8666666666666667,
+    "sourceSeconds": [
+      19.05,
+      19.9
+    ],
+    "crop": [
+      182,
+      33,
+      471,
+      326
+    ]
+  },
+  "slash_11": {
+    "atlas": "res://ui/art/melee_skills/slash_11.png",
+    "frames": 51,
+    "fps": 60,
+    "impact": 0.21666666666666667,
+    "duration": 0.85,
+    "sourceSeconds": [
+      20.983333333333334,
+      21.816666666666666
+    ],
+    "crop": [
+      158,
+      154,
+      479,
+      208
+    ]
+  },
+  "slash_12": {
+    "atlas": "res://ui/art/melee_skills/slash_12.png",
+    "frames": 52,
+    "fps": 60,
+    "impact": 0.21666666666666667,
+    "duration": 0.8666666666666667,
+    "sourceSeconds": [
+      22.8,
+      23.65
+    ],
+    "crop": [
+      158,
+      153,
+      483,
+      209
+    ]
+  },
+  "slash_13": {
+    "atlas": "res://ui/art/melee_skills/slash_13.png",
+    "frames": 46,
+    "fps": 60,
+    "impact": 0.23333333333333334,
+    "duration": 0.7666666666666667,
+    "sourceSeconds": [
+      24.516666666666666,
+      25.266666666666666
+    ],
+    "crop": [
+      159,
+      129,
+      479,
+      228
+    ]
+  },
+  "slash_14": {
+    "atlas": "res://ui/art/melee_skills/slash_14.png",
+    "frames": 52,
+    "fps": 60,
+    "impact": 0.23333333333333334,
+    "duration": 0.8666666666666667,
+    "sourceSeconds": [
+      25.933333333333334,
+      26.783333333333335
+    ],
+    "crop": [
+      159,
+      129,
+      481,
+      228
+    ]
+  },
+  "slash_15": {
+    "atlas": "res://ui/art/melee_skills/slash_15.png",
+    "frames": 52,
+    "fps": 60,
+    "impact": 0.1,
+    "duration": 0.8666666666666667,
+    "sourceSeconds": [
+      27.666666666666668,
+      28.516666666666666
+    ],
+    "crop": [
+      194,
+      71,
+      453,
+      289
+    ]
+  },
+  "slash_16": {
+    "atlas": "res://ui/art/melee_skills/slash_16.png",
+    "frames": 52,
+    "fps": 60,
+    "impact": 0.1,
+    "duration": 0.8666666666666667,
+    "sourceSeconds": [
+      29.316666666666666,
+      30.166666666666668
+    ],
+    "crop": [
+      187,
+      67,
+      453,
+      293
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "title": "王诤技能试验",
+  "visibleInMenu": false,
+  "additionalCards": ["B07"],
+  "battles": [
+    {
+      "drawTarget": 4, "actionPoints": 8, "deploySlots": 5, "shop": false, "postBattlePicks": 0,
+      "waves": [
+        {"time": 5, "enemyId": "TANK", "count": 5, "routeId": "R4", "interval": 4},
+        {"time": 12, "enemyId": "TANK", "count": 2, "routeId": "R5", "interval": 7}
+      ]
+    }
+  ]
+}

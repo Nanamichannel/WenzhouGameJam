@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "note": "Demo 出怪表；M1 直接消费。只使用基础普通攻击怪。",
+  "spawns": [
+    {"battle": 1, "time": 0.0,  "enemyId": "WARRIOR", "count": 2, "routeId": "R4", "interval": 1.5, "note": "W1"},
+    {"battle": 1, "time": 10.0, "enemyId": "ARCHER",  "count": 2, "routeId": "R5", "interval": 1.0, "note": "W1"},
+    {"battle": 1, "time": 22.0, "enemyId": "WARRIOR", "count": 2, "routeId": "R4", "interval": 1.5, "note": "W1"},
+
+    {"battle": 2, "time": 0.0,  "enemyId": "WARRIOR", "count": 2, "routeId": "R4", "interval": 1.5, "note": "W2"},
+    {"battle": 2, "time": 8.0,  "enemyId": "ARCHER",  "count": 2, "routeId": "R5", "interval": 1.0, "note": "W2"},
+    {"battle": 2, "time": 18.0, "enemyId": "TANK",    "count": 1, "routeId": "R4", "interval": 0.0, "note": "W2"},
+    {"battle": 2, "time": 26.0, "enemyId": "WARRIOR", "count": 2, "routeId": "R4", "interval": 1.5, "note": "W2"},
+
+    {"battle": 3, "time": 0.0,  "enemyId": "WARRIOR", "count": 2, "routeId": "R4", "interval": 1.5, "note": "W3"},
+    {"battle": 3, "time": 0.0,  "enemyId": "ARCHER",  "count": 2, "routeId": "R5", "interval": 1.0, "note": "W3"},
+    {"battle": 3, "time": 12.0, "enemyId": "TANK",    "count": 1, "routeId": "R4", "interval": 0.0, "note": "W3"},
+    {"battle": 3, "time": 22.0, "enemyId": "WARRIOR", "count": 3, "routeId": "R4", "interval": 1.2, "note": "W3"},
+    {"battle": 3, "time": 32.0, "enemyId": "ARCHER",  "count": 3, "routeId": "R5", "interval": 1.0, "note": "W3"},
+
+    {"battle": 4, "time": 0.0,  "enemyId": "BOSS_A",  "count": 1, "routeId": "R3", "interval": 0.0, "note": "Boss"},
+    {"battle": 4, "time": 6.0,  "enemyId": "WARRIOR", "count": 2, "routeId": "R4", "interval": 1.5, "note": "Boss add"},
+    {"battle": 4, "time": 16.0, "enemyId": "ARCHER",  "count": 2, "routeId": "R5", "interval": 1.0, "note": "Boss add"},
+    {"battle": 4, "time": 26.0, "enemyId": "TANK",    "count": 1, "routeId": "R4", "interval": 0.0, "note": "Boss add"}
+  ]
+}

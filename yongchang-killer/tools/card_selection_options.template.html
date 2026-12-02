@@ -1,0 +1,24 @@
+<div id="selection-options-20261202">
+  <style>
+    #selection-options-20261202 video {display:block;width:100%;height:auto;aspect-ratio:13/6;object-fit:contain}
+    #selection-options-20261202 .rarities {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center;gap:calc(var(--font-size-base)*.5);margin-bottom:calc(var(--font-size-base)*.5);color:var(--foreground)}
+  </style>
+  <div class="rarities" aria-label="每套效果从左至右为白卡、蓝卡、金卡"><span>白卡</span><span>蓝卡</span><span>金卡</span></div>
+  <div class="viz-carousel" aria-label="三套选中特效" data-previous-label="上一套" data-next-label="下一套">
+    <section data-variant="灵焰描边" aria-label="灵焰描边，金卡附加双侧金焰与星芒">
+      <video controls muted playsinline loop preload="metadata" poster="__POSTER_A__" aria-label="灵焰描边实际游戏渲染，左白、中蓝、右金">
+        <source src="__VIDEO_A__" type="video/mp4">
+      </video>
+    </section>
+    <section data-variant="回锋流光" aria-label="回锋流光，金卡附加双层环流与游动星芒" hidden>
+      <video controls muted playsinline loop preload="metadata" poster="__POSTER_B__" aria-label="回锋流光实际游戏渲染，左白、中蓝、右金">
+        <source src="__VIDEO_B__" type="video/mp4">
+      </video>
+    </section>
+    <section data-variant="敕印开阵" aria-label="敕印开阵，金卡附加日轮、冠纹与落金粒子" hidden>
+      <video controls muted playsinline loop preload="metadata" poster="__POSTER_C__" aria-label="敕印开阵实际游戏渲染，左白、中蓝、右金">
+        <source src="__VIDEO_C__" type="video/mp4">
+      </video>
+    </section>
+  </div>
+</div>
